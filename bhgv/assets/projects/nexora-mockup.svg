@@ -1,0 +1,155 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151b"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="glow8" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn8" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#a7b0ff"/>
+    </linearGradient>
+    <linearGradient id="card8a" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="card8b" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ff8fd6" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#ff8fd6" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="soft8" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="dotgrid8" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff"/>
+    </pattern>
+    <radialGradient id="vignette8" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg8)"/>
+  <circle cx="980" cy="120" r="360" fill="url(#glow8)"/>
+  <circle cx="120" cy="700" r="260" fill="url(#glow8)"/>
+
+  <!-- ============ LEFT: EVENT DISCOVERY WINDOW ============ -->
+  <g filter="url(#soft8)">
+    <rect x="70" y="90" width="620" height="600" rx="20" fill="#101014" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="70" y="90" width="620" height="56" rx="20" fill="#16161c"/>
+    <rect x="70" y="122" width="620" height="24" fill="#16161c"/>
+    <circle cx="102" cy="118" r="6" fill="#ff6159" opacity="0.7"/>
+    <circle cx="124" cy="118" r="6" fill="#ffbd2e" opacity="0.7"/>
+    <circle cx="146" cy="118" r="6" fill="#28c93f" opacity="0.7"/>
+    <text x="380" y="123" text-anchor="middle" fill="#9a9aa3" font-size="14" letter-spacing="0.5">NEXORA — Where Campus Comes Alive</text>
+
+    <!-- search + filters -->
+    <rect x="102" y="170" width="556" height="40" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+    <circle cx="122" cy="190" r="6" fill="none" stroke="#67676f" stroke-width="1.6"/>
+    <line x1="126" y1="194" x2="132" y2="200" stroke="#67676f" stroke-width="1.6"/>
+    <text x="140" y="195" fill="#67676f" font-size="12.5">Search events, venues, categories…</text>
+
+    <g font-size="11" font-weight="700">
+      <rect x="102" y="222" width="80" height="26" rx="13" fill="#7c8cff" opacity="0.85"/>
+      <text x="142" y="239" text-anchor="middle" fill="#0a0a0d">FEATURED</text>
+      <rect x="190" y="222" width="64" height="26" rx="13" fill="#1c1c22"/>
+      <text x="222" y="239" text-anchor="middle" fill="#9a9aa3">MUSIC</text>
+      <rect x="262" y="222" width="60" height="26" rx="13" fill="#1c1c22"/>
+      <text x="292" y="239" text-anchor="middle" fill="#9a9aa3">TECH</text>
+      <rect x="330" y="222" width="62" height="26" rx="13" fill="#1c1c22"/>
+      <text x="361" y="239" text-anchor="middle" fill="#9a9aa3">SPORTS</text>
+    </g>
+
+    <!-- featured countdown -->
+    <rect x="102" y="264" width="556" height="86" rx="14" fill="url(#card8a)" stroke="#7c8cff" stroke-opacity="0.3"/>
+    <text x="122" y="292" fill="#f3f3f6" font-size="16" font-weight="700">Nexora Main Stage — Battle of Bands</text>
+    <text x="122" y="312" fill="#c7c7cf" font-size="12">Amphitheatre · 800 seats · 612 registered</text>
+    <g font-size="18" font-weight="700" fill="#f3f3f6">
+      <rect x="470" y="276" width="46" height="44" rx="8" fill="#0d0d10"/>
+      <text x="493" y="304" text-anchor="middle">02</text>
+      <text x="516" y="304" fill="#67676f" font-size="16">:</text>
+      <rect x="524" y="276" width="46" height="44" rx="8" fill="#0d0d10"/>
+      <text x="547" y="304" text-anchor="middle">14</text>
+      <text x="570" y="304" fill="#67676f" font-size="16">:</text>
+      <rect x="578" y="276" width="46" height="44" rx="8" fill="#0d0d10"/>
+      <text x="601" y="304" text-anchor="middle">36</text>
+    </g>
+
+    <!-- event cards grid -->
+    <g>
+      <rect x="102" y="368" width="266" height="128" rx="12" fill="url(#card8a)" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="120" y="396" fill="#f3f3f6" font-size="14" font-weight="700">CodeStorm Hackathon</text>
+      <text x="120" y="416" fill="#9a9aa3" font-size="11.5">Lab Block C · Teams of 4</text>
+      <rect x="120" y="430" width="66" height="20" rx="10" fill="#28c93f" opacity="0.16"/>
+      <text x="153" y="444" text-anchor="middle" fill="#5fd97a" font-size="10" font-weight="700">42 SEATS</text>
+      <path d="M330 466 l10 -6 v12 z" fill="#ff8fd6"/>
+
+      <rect x="392" y="368" width="266" height="128" rx="12" fill="url(#card8b)" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="410" y="396" fill="#f3f3f6" font-size="14" font-weight="700">Street Dance Battle</text>
+      <text x="410" y="416" fill="#9a9aa3" font-size="11.5">Open Court · Solo / Duo</text>
+      <rect x="410" y="430" width="82" height="20" rx="10" fill="#ffbd2e" opacity="0.18"/>
+      <text x="451" y="444" text-anchor="middle" fill="#ffce5c" font-size="10" font-weight="700">ALMOST FULL</text>
+      <path d="M620 466 l10 -6 v12 z" fill="#7c8cff"/>
+    </g>
+
+    <!-- campus map preview -->
+    <rect x="102" y="512" width="556" height="94" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="122" y="536" fill="#9a9aa3" font-size="12" letter-spacing="0.06em">CAMPUS MAP</text>
+    <circle cx="150" cy="568" r="5" fill="#7c8cff"/>
+    <circle cx="230" cy="580" r="5" fill="#ff8fd6"/>
+    <circle cx="320" cy="558" r="5" fill="#ffbd2e"/>
+    <circle cx="410" cy="576" r="5" fill="#5fd97a"/>
+    <path d="M150 568 L230 580 L320 558 L410 576" stroke="#3a3a44" stroke-width="1.5" fill="none" stroke-dasharray="2 4"/>
+    <text x="500" y="572" fill="#67676f" font-size="11">4 active venues</text>
+
+    <line x1="102" y1="626" x2="658" y2="626" stroke="#1c1c22" stroke-width="1.5"/>
+    <text x="102" y="656" fill="#67676f" font-size="11.5" font-family="monospace">localStorage: nexora-registrations, nexora-favorites, nexora-theme</text>
+  </g>
+
+  <!-- ============ RIGHT: REGISTRATION / DIGITAL PASS CARD ============ -->
+  <g filter="url(#soft8)">
+    <rect x="740" y="170" width="392" height="440" rx="20" fill="#131319" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="772" y="222" fill="#f3f3f6" font-size="20" font-weight="700">Digital event pass</text>
+    <text x="772" y="248" fill="#67676f" font-size="13">Step 4 of 4 · Review &amp; confirm</text>
+
+    <rect x="772" y="266" width="328" height="10" rx="5" fill="#1c1c22"/>
+    <rect x="772" y="266" width="328" height="10" rx="5" fill="url(#btn8)"/>
+
+    <rect x="772" y="296" width="328" height="180" rx="14" fill="url(#card8a)" stroke="#7c8cff" stroke-opacity="0.35"/>
+    <text x="792" y="326" fill="#f3f3f6" font-size="15" font-weight="700">CodeStorm Hackathon</text>
+    <text x="792" y="346" fill="#c7c7cf" font-size="11.5">Team Nightowls · 4 members</text>
+    <line x1="792" y1="366" x2="1072" y2="366" stroke="#ffffff" stroke-opacity="0.12" stroke-dasharray="4 4"/>
+    <g fill="#0a0a0d" stroke="#ffffff" stroke-opacity="0.5">
+      <rect x="792" y="380" width="60" height="60" rx="6" fill="#f3f3f6"/>
+      <rect x="800" y="388" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="816" y="388" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="832" y="388" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="800" y="404" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="832" y="404" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="800" y="420" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="816" y="420" width="10" height="10" fill="#0a0a0d"/>
+      <rect x="832" y="420" width="10" height="10" fill="#0a0a0d"/>
+    </g>
+    <text x="868" y="398" fill="#e6e6ea" font-size="11">ID: NXR-2026-0417</text>
+    <text x="868" y="416" fill="#67676f" font-size="10.5">Lab Block C · Sat 9:00 AM</text>
+    <text x="868" y="434" fill="#67676f" font-size="10.5">Demo pass · not a real ticket</text>
+
+    <line x1="772" y1="496" x2="1100" y2="496" stroke="#1c1c22" stroke-width="1.5"/>
+    <text x="772" y="526" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">VALIDATION</text>
+    <rect x="772" y="538" width="328" height="46" rx="10" fill="#28c93f" opacity="0.1"/>
+    <circle cx="794" cy="561" r="9" fill="none" stroke="#5fd97a" stroke-width="2"/>
+    <path d="M789 561 l4 4 8-8" stroke="#5fd97a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="812" y="566" fill="#5fd97a" font-size="12.5" font-weight="600">No duplicate registration found</text>
+
+    <rect x="772" y="596" width="328" height="50" rx="12" fill="url(#btn8)"/>
+    <text x="936" y="626" text-anchor="middle" fill="#0a0a0d" font-size="15" font-weight="700">Confirm &amp; get pass</text>
+  </g>
+
+  <path d="M700 380 C 715 380, 720 380, 738 380" stroke="#7c8cff" stroke-width="2" stroke-dasharray="3 6" opacity="0.5" fill="none"/>
+
+  <rect width="1200" height="780" fill="url(#dotgrid8)" opacity="0.03" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="780" fill="url(#vignette8)"/>
+</svg>

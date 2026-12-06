@@ -1,0 +1,1209 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-motion="on">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bhargava Vagathuri — Builder &amp; CS Student</title>
+<meta name="description" content="Portfolio of Bhargava Vagathuri — Computer Science student at Sai University building across web, AI and security." />
+<meta property="og:title" content="Bhargava Vagathuri — Builder & CS Student" />
+<meta property="og:description" content="Computer Science student building across web, AI and security." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23111114'/%3E%3Ctext x='50' y='64' font-family='Space Grotesk, sans-serif' font-size='44' font-weight='700' fill='%237c8cff' text-anchor='middle'%3EBV%3C/text%3E%3C/svg%3E" />
+<script>
+/* Genesis intro bootstrap — runs before first paint. Decides full / short / skip and arms a failsafe. */
+(function(){var d=document.documentElement,m='full';
+try{
+  var rm=window.matchMedia('(prefers-reduced-motion: reduce)').matches||d.getAttribute('data-motion')==='off';
+  if(rm||location.hash.length>1)m='skip';           /* reduced motion, or a direct #section link */
+  else if(sessionStorage.getItem('bv-intro')==='1')m='short';  /* already seen in this tab session */
+}catch(e){}
+d.setAttribute('data-intro',m);
+if(m!=='skip')d.setAttribute('data-hero-hold','');
+/* Failsafe: even if every other script fails, the site opens by itself. */
+/* If the intro script itself fails to load, open immediately. */
+window.addEventListener('error',function(e){var t=e.target;if((t&&t.tagName==='SCRIPT'&&/intro\.js/.test(t.src||''))||(e.filename&&/intro\.js/.test(e.filename))){d.setAttribute('data-intro','done');d.removeAttribute('data-hero-hold');}},true);
+window.__bvIntroFail=setTimeout(function(){d.setAttribute('data-intro','done');d.removeAttribute('data-hero-hold');},8000);
+})();
+</script>
+<noscript><style>#loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+<link rel="stylesheet" href="css/styles.css?v=20261205-update">
+<link rel="stylesheet" href="css/beat-me.css?v=20261205-update">
+</head>
+<body>
+
+<div id="grain"></div>
+<div id="ambient-light"></div>
+<div id="loader" aria-label="Loading portfolio">
+  <div class="gl-panel gl-panel--l"></div>
+  <div class="gl-panel gl-panel--r"></div>
+  <div class="gl-rays" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <span class="gl-point" aria-hidden="true"></span>
+  <div class="mark gl-mark" aria-hidden="true">BV.</div>
+  <div class="gl-pulse" aria-hidden="true"></div>
+  <div class="gl-stage">
+    <div class="gl-portrait" aria-hidden="true">
+      <canvas id="gl-portrait"></canvas>
+      <div class="gl-monogram">BV.</div>
+    </div>
+    <div class="gl-identity">
+      <p class="gl-name" id="gl-name">Bhargava Vagathuri</p>
+      <p class="gl-role" id="gl-role">Creator / Engineer / Explorer</p>
+      <p class="gl-line" id="gl-line">Building systems. Exploring possibilities.</p>
+    </div>
+  </div>
+  <p class="gl-status" id="gl-status" role="status" aria-live="polite">Initializing</p>
+  <div class="gl-scan" aria-hidden="true"></div>
+  <canvas class="gl-fx" id="gl-fx" aria-hidden="true"></canvas>
+  <button class="gl-skip" id="gl-skip" type="button" aria-label="Skip intro animation">Skip intro</button>
+</div>
+<script src="js/intro.js?v=20261205-update"></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ico-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol></svg>
+<canvas id="cursor-trail" aria-hidden="true"></canvas>
+<div id="cursor" aria-hidden="true">
+  <span class="cursor-aura"></span>
+  <span class="cursor-core"></span>
+  <span class="label"></span>
+</div>
+
+<header id="nav">
+  <a href="#hero" class="logo" id="logo-mark">B<span>V</span>.</a>
+  <nav class="links" id="nav-links">
+    <div id="nav-indicator"></div>
+    <a href="#about" data-section="about" data-magnetic>About</a>
+    <a href="#svbg" data-section="svbg" data-magnetic data-cursor="explore">SVBG Labs</a>
+    <a href="#work" data-section="work" data-magnetic>Work</a>
+    <a href="#certs" data-section="certs" data-magnetic>Learning</a>
+    <a href="#experience" data-section="experience" data-magnetic>Experience</a>
+    <a href="#challenge" data-beat-me data-magnetic>Play Me</a>
+    <a href="#contact" data-section="contact" data-magnetic>Contact</a>
+  </nav>
+  <div class="nav-right">
+    <a class="icon-btn nav-linkedin" target="_blank" rel="noopener noreferrer" data-linkedin aria-label="LinkedIn profile (opens in a new tab)" title="LinkedIn"><svg class="ico-li " viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-linkedin"/></svg></a>
+    <button class="icon-btn" id="theme-toggle" aria-label="Toggle theme" title="Toggle theme (T)">
+      <svg id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+    </button>
+    <button class="menu-btn icon-btn" id="open-menu" aria-label="Open menu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="mobile-menu">
+  <button id="close-menu" aria-label="Close menu">
+    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+  </button>
+  <a href="#about">About</a>
+  <a href="#svbg">SVBG Labs</a>
+  <a href="#work">Work</a>
+  <a href="#certs">Learning</a>
+  <a href="#experience">Experience</a>
+  <a href="#challenge" data-beat-me>Play Me ⚡</a>
+  <a href="#contact">Contact</a>
+  <a target="_blank" rel="noopener noreferrer" data-linkedin aria-label="LinkedIn profile (opens in a new tab)">LinkedIn ↗</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-canvas-wrap">
+    <div class="hero-glow" id="hero-glow"></div>
+    <canvas id="hero-canvas"></canvas>
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-badges">
+      <p class="eyebrow hero-eyebrow">Bhargava Vagathuri</p>
+      <span class="founder-badge">FOUNDING SVBG</span>
+    </div>
+    <h1 class="hero-title">
+      <span class="line"><span>I build things</span></span>
+      <span class="line"><span>that <em>work</em> — and worlds worth exploring.</span></span>
+    </h1>
+    <p class="hero-sub">Computer Science student at Sai University, currently founding SVBG Labs, the studio I build and ship my projects under — working at the intersection of software, artificial intelligence and security, with a game developer's instinct for making things feel good to use.</p>
+    <div class="hero-ctas">
+      <a href="#work" class="btn btn-primary" data-magnetic>Explore my work
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#contact" class="btn btn-ghost" data-magnetic>Let's connect</a>
+      <a class="btn btn-ghost btn-linkedin" target="_blank" rel="noopener noreferrer" data-linkedin data-magnetic aria-label="Connect on LinkedIn (opens in a new tab)"><svg class="ico-li " viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-linkedin"/></svg>LinkedIn</a>
+    </div>
+  </div>
+  <div class="scroll-cue" id="scroll-cue"><span>Scroll</span><span class="dot"></span></div>
+</section>
+
+<!-- BEAT ME INVITATION -->
+<section id="challenge" class="bm-invite" aria-labelledby="bm-invite-title">
+  <div class="wrap">
+    <div class="bm-invite-inner reveal">
+      <div class="bm-invite-copy">
+        <p class="eyebrow">Mini game</p>
+        <h2 id="bm-invite-title">Think you can beat me?</h2>
+        <p>Five rounds. One developer. Your reflexes against mine.</p>
+      </div>
+      <button type="button" class="btn btn-primary bm-invite-btn" data-beat-me data-magnetic>Challenge me ⚡</button>
+    </div>
+  </div>
+</section>
+
+<!-- NAME MARQUEE -->
+<div class="name-marquee-wrap">
+  <div class="name-marquee">
+    <div class="name-marquee-track" id="name-marquee-track">
+      <span class="name-marquee-item">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item outline">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item outline">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item outline">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+      <span class="name-marquee-item outline">Vagathuri Bhargava<span class="name-sep">✦</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="pad">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="reveal">
+        <p class="eyebrow">About</p>
+        <h2 style="margin-top:18px; font-size:clamp(28px,4vw,42px);">A developer who cares about how technology feels.</h2>
+        <p class="lead" style="margin-top:26px;">I'm a Computer Science student, currently founding <strong>SVBG Labs</strong> and passionate about software engineering, artificial intelligence and building digital experiences that feel considered — not just functional.</p>
+        <p class="body">What started as curiosity about game design has grown into a broader fascination with how systems work end to end: writing clean logic in C and Python, exploring generative AI and agentic workflows, understanding how attackers think through ethical hacking, and shipping real interfaces people actually use. I learn by building, then building again.</p>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="stats">
+          <div class="stat"><b data-count="2029" data-format="year">0</b><span>Expected graduation, B.Tech CSE at Sai University</span></div>
+          <div class="stat"><b data-count="11" data-suffix="+">0</b><span>Certifications earned across AI, security &amp; web in 2026</span></div>
+          <div class="stat"><b data-count="3">0</b><span>Domains in active focus — Web, AI, Security</span></div>
+          <div class="stat"><b data-static="∞">∞</b><span>Ideas still forming</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SVBG LABS -->
+<section id="svbg" class="pad svbg-section">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">SVBG Labs</p>
+      <h2>Something I built from an idea.</h2>
+      <p class="lead" style="margin-top:18px; max-width:760px;"><strong>SVBG Labs</strong> — Synaptic Vector Brain Grid — is a technology venture I created to turn my ideas, experiments, and curiosity into real digital products.</p>
+    </div>
+
+    <div class="svbg-intro reveal reveal-delay-1">
+      <p>I created SVBG Labs with the belief that learning technology should go beyond writing code. It should be about building, experimenting, solving problems, and creating things that feel meaningful.</p>
+      <p>SVBG Labs is my personal technology ecosystem where I explore Artificial Intelligence, Software Engineering, Cybersecurity, Data, Human Intelligence, and immersive digital experiences.</p>
+      <p>What started as an idea became a place where I could take a concept from a blank screen and turn it into something people can actually interact with.</p>
+    </div>
+
+
+    <div class="svbg-launch reveal reveal-delay-1">
+      <div class="svbg-launch-copy">
+        <span class="svbg-status"><span aria-hidden="true"></span>In progress · Built with intention</span>
+        <h3>The next chapter<br>is taking shape.</h3>
+        <p>SVBG Labs is still in the making — a home for the products I build, the questions I explore, and the experiments that deserve to become something more.</p>
+        <p>From shared experiences like CartShare to research into trustworthy machine learning with NeuralShift Lab, the direction is the same: thoughtful engineering, useful ideas, and room to keep improving.</p>
+        <div class="svbg-focus"><span>Build useful products.</span><span>Question how systems work.</span><span>Turn learning into what comes next.</span></div>
+        <p class="svbg-only-beginning">A work in progress. A long-term vision.</p>
+      </div>
+      <figure class="svbg-qr">
+        <button type="button" class="svbg-qr-open" data-svbg-toggle aria-label="Show the SVBG Labs artwork" aria-pressed="false">
+          <img src="assets/svbg-labs-qr.png" width="784" height="784" alt="SVBG Labs QR code — scan with your phone camera" loading="lazy">
+        </button>
+        <figcaption><strong data-svbg-caption>Scan into SVBG Labs.</strong><span data-svbg-hint>Click the QR code to reveal the artwork. Click again to switch back.</span><span class="svbg-qr-note">The lab is evolving. Stay curious.</span></figcaption>
+        <button type="button" class="project-links svbg-enlarge" data-open-modal="modal-svbg-qr">Enlarge image ↗</button>
+        <a class="project-links" href="assets/svbg-labs-qr.png" download="SVBG-Labs-QR.png">Save QR code ↓</a>
+      </figure>
+    </div>
+
+    <div class="reveal reveal-delay-2" style="margin-top:56px;">
+      <p class="eyebrow" style="margin-bottom:20px;">What I build</p>
+      <div class="explore-grid svbg-build-grid">
+        <div class="explore-card">
+          <span class="num">01</span>
+          <h4>AI &amp; Intelligent Systems</h4>
+          <p>Exploring AI, intelligent interfaces, automation, and systems designed around human interaction.</p>
+        </div>
+        <div class="explore-card">
+          <span class="num">02</span>
+          <h4>Software &amp; Web Technologies</h4>
+          <p>Building modern applications, interactive platforms, full-stack systems, and experimental web experiences.</p>
+        </div>
+        <div class="explore-card">
+          <span class="num">03</span>
+          <h4>Cybersecurity</h4>
+          <p>Exploring security, privacy, defensive concepts, and the challenges of building safer digital systems.</p>
+        </div>
+        <div class="explore-card">
+          <span class="num">04</span>
+          <h4>Experimental Technology</h4>
+          <p>Turning unconventional ideas into prototypes, experiences, and products that push me to learn something new.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="svbg-idea reveal reveal-delay-1">
+      <div class="svbg-idea-text">
+        <p class="eyebrow" style="margin-bottom:16px;">The idea behind SVBG</p>
+        <p>I didn't want SVBG Labs to be just another collection of projects. I wanted it to become a living ecosystem of ideas — something that evolves as I learn, build, fail, improve, and discover new possibilities.</p>
+        <p class="svbg-triplet">Every product starts with a question.<br>Every experiment becomes a lesson.<br>And every lesson becomes the foundation for what comes next.</p>
+      </div>
+      <div class="svbg-vision-card">
+        <p class="eyebrow" style="margin-bottom:16px;">My vision</p>
+        <h3>Build. Experiment.<br>Connect. Evolve.</h3>
+        <p>SVBG Labs is my way of exploring what happens when technology, intelligence, and curiosity come together.</p>
+        <p class="svbg-only-beginning">This is only the beginning.</p>
+      </div>
+    </div>
+
+    <div class="svbg-signature reveal">
+      <span class="svbg-signature-mark">SVBG</span>
+      <div class="svbg-signature-text">
+        <strong>SVBG Labs</strong>
+        <span>Synaptic Vector Brain Grid</span>
+        <span class="svbg-signature-credit">Founding SVBG · Bhargava Vagathuri</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Featured work</p>
+      <h2>Built, shipped, still improving.</h2>
+      <p>Founding <strong>SVBG Labs</strong>, the studio I am bringing these projects together under. A look at what I've built so far — and what I'm actively building toward.</p>
+    </div>
+
+    <div class="work-carousel" id="work-carousel" aria-label="Featured projects"><div class="work-track">
+    <div class="project-feature project-spotlight" id="project-card-neuralshift" data-open-modal="modal-project-neuralshift" tabindex="0" role="button" aria-label="Open case study for NeuralShift Lab" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/neuralshift-mockup.svg" alt="NeuralShift Lab — research workflow from controlled image shifts to reliability evaluation" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Research spotlight · 2026</span>
+        <h3>NeuralShift Lab</h3>
+        <p>When the input changes, can you still trust the prediction? A reproducible Python research platform exploring model reliability, confidence calibration and uncertainty under controlled image corruptions.</p>
+        <div class="tech-row"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">ML Reliability</span><span class="chip">Reproducible Research</span></div>
+        <span class="project-links">Explore the research <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </div>
+
+
+    <div class="project-feature project-spotlight" id="project-card-cartshare" data-open-modal="modal-project-cartshare" tabindex="0" role="button" aria-label="Open case study for CartShare" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/cartshare-mockup.svg" alt="CartShare app — shared cart, activity log and printable receipt" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Product spotlight · 2026</span>
+        <h3>CartShare</h3>
+        <p>One cart, every roommate, zero backtracking. CartShare turns chaotic group shopping — the WhatsApp threads, the sticky notes, the "wait, did anyone add milk?" — into one live shared cart with a real-time activity log and an audit-ready printable receipt.</p>
+        <div class="tech-row">
+          <span class="chip">Real-time Sync</span>
+          <span class="chip">Activity Log</span>
+          <span class="chip">Shared State</span>
+          <span class="chip">Receipt Generation</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-orbital" data-open-modal="modal-project-orbital" tabindex="0" role="button" aria-label="Open case study for Orbital999" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/orbital999-mockup.svg" alt="Orbital999 — real-time crisis intelligence map and command center mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Personal Project · 2026</span>
+        <h3>Orbital999 — Crisis Intelligence Platform</h3>
+        <p>A map-centric command center for monitoring simulated disasters, emergency resources and infrastructure health in real time — 22+ incidents, 32 resources and 16 infrastructure assets, a live MapLibre map with a heatmap, a six-scenario simulation engine, dispatchable units, analytics, and a command palette, entirely client-side with no backend.</p>
+        <div class="tech-row">
+          <span class="chip">React + TypeScript</span>
+          <span class="chip">MapLibre GL</span>
+          <span class="chip">Realtime Simulation</span>
+          <span class="chip">Recharts</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-syncspace" data-open-modal="modal-project-syncspace" tabindex="0" role="button" aria-label="Open case study for SyncSpace" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/syncspace-mockup.svg" alt="SyncSpace — real-time collaborative editor with live cursors mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Personal Project · 2026</span>
+        <h3>SyncSpace — Real-Time Collaborative Editor</h3>
+        <p>A distributed-systems take on Google Docs / Notion: Yjs CRDTs for conflict-free concurrent editing, WebSocket sync via Hocuspocus, live remote cursors through Yjs Awareness, offline-first editing cached in IndexedDB, and per-document rooms with SQLite-backed persistence.</p>
+        <div class="tech-row">
+          <span class="chip">React + TypeScript</span>
+          <span class="chip">Yjs CRDTs</span>
+          <span class="chip">WebSockets</span>
+          <span class="chip">Hocuspocus</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-aiei" data-open-modal="modal-project-aiei" tabindex="0" role="button" aria-label="Open case study for AI Engineering Intelligence" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/ai-engineering-intelligence-mockup.svg" alt="AI Engineering Intelligence — engineering dashboard and ML risk prediction mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Personal Project · 2026</span>
+        <h3>AI Engineering Intelligence</h3>
+        <p>Turns GitHub engineering activity into actionable intelligence. Enter a public repo URL and it pulls stars, forks, contributors, commits, pull requests and issues through the GitHub API, persists it all in PostgreSQL, and feeds it into a machine learning model that scores each repository's risk level — surfaced through an interactive Streamlit dashboard.</p>
+        <div class="tech-row">
+          <span class="chip">Python</span>
+          <span class="chip">PostgreSQL</span>
+          <span class="chip">Machine Learning</span>
+          <span class="chip">Streamlit</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-vsp" data-open-modal="modal-project-vsp" tabindex="0" role="button" aria-label="Open case study for Mini Video Streaming Platform" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/video-streaming-mockup.svg" alt="Mini Video Streaming Platform — chunked upload and adaptive HLS player mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Personal Project · 2026</span>
+        <h3>Mini Video Streaming Platform</h3>
+        <p>A YouTube/Twitch-style streaming pipeline built from scratch, with zero third-party streaming SDKs: chunked resumable uploads, an FFmpeg transcoding pipeline that generates multiple renditions without upscaling past the source resolution, and adaptive bitrate delivery over HLS — plus manual range-request handling for scrubbing.</p>
+        <div class="tech-row">
+          <span class="chip">Node.js / Express</span>
+          <span class="chip">FFmpeg</span>
+          <span class="chip">HLS Streaming</span>
+          <span class="chip">Chunked Uploads</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-titanic" data-open-modal="modal-project-titanic" tabindex="0" role="button" aria-label="Open case study for Titanic Survival Prediction" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/titanic-mockup.svg" alt="Titanic Survival Prediction — model comparison and prediction dashboard mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Personal Project · 2026</span>
+        <h3>Titanic Survival Prediction</h3>
+        <p>A classic machine learning problem done properly: five classification models — Logistic Regression, Decision Tree, Random Forest, Gradient Boosting and an ANN — trained on passenger class, sex, age, family and fare data, compared on accuracy, precision, recall, F1 and ROC-AUC, with the best model served through an interactive Streamlit dashboard.</p>
+        <div class="tech-row">
+          <span class="chip">Python</span>
+          <span class="chip">Scikit-learn</span>
+          <span class="chip">Model Comparison</span>
+          <span class="chip">Streamlit</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-nexora" data-open-modal="modal-project-nexora" tabindex="0" role="button" aria-label="Open case study for Nexora" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/nexora-mockup.svg" alt="Nexora — campus festival event discovery and digital pass mockup" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">SVBG Labs · 2026</span>
+        <h3>Nexora — Where Campus Comes Alive</h3>
+        <p>A premium event discovery and registration experience for a university festival: searchable event catalog with filters, a guided four-step registration flow with inline validation, a digital event pass with a downloadable printable ticket, a campus map, a featured-event countdown, and a front-end analytics preview — all in dependency-free HTML, CSS and JavaScript.</p>
+        <div class="tech-row">
+          <span class="chip">HTML5</span>
+          <span class="chip">CSS3</span>
+          <span class="chip">Vanilla JavaScript</span>
+          <span class="chip">No Framework</span>
+        </div>
+        <span class="project-links">View case study
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+        </span>
+      </div>
+    </div>
+
+    <div class="project-feature" id="project-card-imdb" data-open-modal="modal-project-imdb" tabindex="0" role="button" aria-label="Open case study for IMDb Movie Analytics" data-cursor="view">
+      <div class="project-visual has-image">
+        <img src="assets/projects/imdb-mockup.svg" alt="IMDb Movie Analytics — movie discovery, rating analysis and dataset exploration" loading="lazy" style="object-fit:contain; background:#0d0d10; padding:4%;">
+      </div>
+      <div class="project-body">
+        <span class="project-tag">Data Analytics · 2026</span>
+        <h3>IMDb Movie Analytics</h3>
+        <p>Explore the stories behind the movies. A CSV-driven Streamlit dashboard that turns IMDb data into interactive rating, genre, vote and box-office analysis, with flexible filters, movie search and a closer look at the underlying dataset.</p>
+        <div class="tech-row"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Streamlit</span><span class="chip">Plotly</span></div>
+        <span class="project-links">View case study <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+      </div>
+    </div>
+
+    </div></div><!-- /.work-carousel -->
+    <div class="work-browse-bar">
+      <p class="work-carousel-hint" id="work-carousel-hint">Slides on its own — hover to pause, or open a case study.</p>
+      <div class="work-browse-actions">
+        <button type="button" class="btn btn-ghost" id="work-pause" aria-pressed="false" aria-controls="work-carousel">Pause slideshow</button>
+        <button type="button" class="btn btn-primary" id="view-all-projects" aria-expanded="false" aria-controls="all-projects">View all projects <span aria-hidden="true">↓</span></button>
+      </div>
+    </div>
+    <div class="all-projects" id="all-projects" hidden>
+      <div class="all-projects-heading"><p class="eyebrow">The complete collection</p><h3 id="all-projects-title" tabindex="-1">All 9 projects.</h3><p>Research, products and experiments — explore at your own pace.</p></div>
+      <div class="all-projects-grid" id="all-projects-grid"></div>
+      <button type="button" class="btn btn-ghost" id="close-all-projects">Back to featured work ↑</button>
+    </div>
+
+    <div class="reveal reveal-delay-2" style="margin-top:64px;">
+      <p class="eyebrow" style="margin-bottom:20px;">Currently building</p>
+      <div class="explore-grid">
+        <div class="explore-card">
+          <span class="num">01</span>
+          <h4>Ethical Hacking Practice</h4>
+          <p>Applying an internship's worth of offensive-security fundamentals to real reconnaissance and vulnerability exercises.</p>
+        </div>
+        <div class="explore-card">
+          <span class="num">02</span>
+          <h4>Agentic AI Workflows</h4>
+          <p>Designing automation pipelines with n8n — connecting AI agents to real tasks instead of just chat.</p>
+        </div>
+        <div class="explore-card">
+          <span class="num">03</span>
+          <h4>Data-Driven Interfaces</h4>
+          <p>Combining Power BI analytics thinking with front-end craft to make data legible, not just visible.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NOW -->
+<section id="now" class="pad" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Right now</p>
+      <h2>What I'm exploring now.</h2>
+      <p>Current interests, not permanent claims — this list will keep changing.</p>
+    </div>
+    <div class="now-grid reveal reveal-delay-1">
+      <div class="now-card"><span class="dot"></span><h4>AI</h4><p>Exploring agentic workflows and intelligent systems.</p></div>
+      <div class="now-card"><span class="dot"></span><h4>Data Engineering</h4><p>Learning how modern data systems move and transform information.</p></div>
+      <div class="now-card"><span class="dot"></span><h4>Cybersecurity</h4><p>Practicing offensive security and understanding how systems fail.</p></div>
+      <div class="now-card"><span class="dot"></span><h4>Product Design</h4><p>Learning how engineering and interaction design meet.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- GITHUB / ENGINEERING ACTIVITY -->
+<section id="activity" class="pad" style="padding-top:0;">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Engineering activity</p>
+      <h2>What's actually on GitHub.</h2>
+      <p>Pulled straight from <a href="https://github.com/vbhargava0203-glitch" target="_blank" rel="noopener" class="inline-link">github.com/vbhargava0203-glitch</a> — no inflated numbers, just what's actually shipped.</p>
+    </div>
+
+    <div class="activity-grid reveal reveal-delay-1">
+      <div class="activity-stats">
+        <div class="activity-stat">
+          <span class="activity-stat-label">Public repositories</span>
+          <span class="activity-stat-value">7+</span>
+        </div>
+        <div class="activity-stat">
+          <span class="activity-stat-label">Projects featured here</span>
+          <span class="activity-stat-value">9</span>
+        </div>
+        <div class="activity-stat">
+          <span class="activity-stat-label">Primary languages</span>
+          <span class="activity-stat-value activity-stat-value--small">Python · TypeScript · JavaScript</span>
+        </div>
+        <div class="activity-stat">
+          <span class="activity-stat-label">Shipped in 2026</span>
+          <span class="activity-stat-value">8</span>
+        </div>
+        <a href="https://github.com/vbhargava0203-glitch" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic style="margin-top:8px;">View GitHub profile
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+      <div class="activity-graph">
+        <span class="activity-graph-label">Contribution activity · live</span>
+        <img src="https://ghchart.rshah.org/7c3aed/vbhargava0203-glitch" alt="Bhargava Vagathuri's GitHub contribution graph" loading="lazy" class="activity-graph-img">
+        <span class="activity-graph-note">Loads live from GitHub each visit — not a static screenshot.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs" class="pad" style="background:var(--bg-elev); border-top:1px solid var(--border); border-bottom:1px solid var(--border);">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">Continuous learning</p>
+      <h2>A summer of deliberate skill-building.</h2>
+      <p>Every certificate below is real — click any row to view it.</p>
+    </div>
+    <div class="cert-list reveal reveal-delay-1" id="cert-list">
+      <div class="cert-row" data-cert="cert-mantra-2026-overall" tabindex="0" role="button">
+        <span class="cert-date">Summer 2026</span>
+        <div><div class="cert-name">MANTRA 2026 — Modern Automation, New-Age Technologies and Responsive AI</div><div class="cert-issuer">Sai University — School of Computing &amp; Data Science</div></div>
+        <span class="cert-badge">All 4 Modules</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-hackathon" tabindex="0" role="button">
+        <span class="cert-date">Feb – Mar 2026</span>
+        <div><div class="cert-name">Ctrl C + Ctrl V Hackathon — Participation</div><div class="cert-issuer">FOSS Club, Sai University</div></div>
+        <span class="cert-badge">Certificate</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-agentic-ai" tabindex="0" role="button">
+        <span class="cert-date">Apr 2026</span>
+        <div><div class="cert-name">Agentic AI &amp; Workflow Automation using n8n</div><div class="cert-issuer">Sai University — School of Computing &amp; Data Science</div></div>
+        <span class="cert-badge">Workshop</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-web-internship" tabindex="0" role="button">
+        <span class="cert-date">Jun – Aug 2026</span>
+        <div><div class="cert-name">Website Design &amp; Development Internship</div><div class="cert-issuer">Internship Studio</div></div>
+        <span class="cert-badge">Internship</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-ethical-hacking-internship" tabindex="0" role="button">
+        <span class="cert-date">Jun – Aug 2026</span>
+        <div><div class="cert-name">Ethical Hacking Internship</div><div class="cert-issuer">Internship Studio</div></div>
+        <span class="cert-badge">Internship</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-mantra-webdev" tabindex="0" role="button">
+        <span class="cert-date">Jun 2026</span>
+        <div><div class="cert-name">Modern Web Development — MANTRA Module 1</div><div class="cert-issuer">Sai University Summer School</div></div>
+        <span class="cert-badge">Completed</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-mantra-powerbi" tabindex="0" role="button">
+        <span class="cert-date">Jun 2026</span>
+        <div><div class="cert-name">Data Analytics &amp; Power BI — MANTRA Module 2</div><div class="cert-issuer">Sai University Summer School</div></div>
+        <span class="cert-badge">Completed</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-ai-cybersecurity" tabindex="0" role="button">
+        <span class="cert-date">Jun 2026</span>
+        <div><div class="cert-name">Artificial Intelligence for Cybersecurity</div><div class="cert-issuer">LinkedIn Learning</div></div>
+        <span class="cert-badge">Course</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-mantra-n8n-agentic" tabindex="0" role="button">
+        <span class="cert-date">Jun – Jul 2026</span>
+        <div><div class="cert-name">n8n and Agentic AI — MANTRA Module 3</div><div class="cert-issuer">Sai University Summer School</div></div>
+        <span class="cert-badge">Completed</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+      <div class="cert-row" data-cert="cert-data-engineering" tabindex="0" role="button">
+        <span class="cert-date">Aug 2026</span>
+        <div><div class="cert-name">Data Engineering Foundations</div><div class="cert-issuer">LinkedIn Learning</div></div>
+        <span class="cert-badge">Course</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+
+      <div class="cert-row" data-cert="cert-mantra-genai" tabindex="0" role="button">
+        <span class="cert-date">Jul 2026</span>
+        <div><div class="cert-name">Generative AI and Responsible AI — MANTRA Module 4</div><div class="cert-issuer">Sai University Summer School</div></div>
+        <span class="cert-badge">Completed</span>
+        <span class="cert-view">View <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="pad">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <p class="eyebrow">A year of building</p>
+      <h2>How the last year has taken shape.</h2>
+    </div>
+
+    <div class="year-story reveal">
+      <p class="year-story-lead">The past year has been defined by building, experimenting, and pushing ideas beyond their initial concepts.</p>
+      <p>From real-time collaborative applications and full-stack platforms to AI-powered tools, cybersecurity projects, and interactive digital experiences, each project has brought new technical challenges and opportunities to improve.</p>
+      <p>Through SVBG Labs, I've been bringing these efforts together with a focus on thoughtful engineering, ambitious ideas, and meaningful digital products.</p>
+      <p>Along the way, I've worked across software development, machine learning, system architecture, and user experience — constantly improving how I design, develop, and deliver.</p>
+      <p class="year-story-emphasis">2026 has been a year of execution, evolution, and bigger ambitions.</p>
+      <p class="year-story-signoff">And the work continues.</p>
+    </div>
+
+    <details class="experience-milestones">
+      <summary>Explore learning &amp; experience milestones <span aria-hidden="true">+</span></summary>
+    <div class="timeline" id="timeline">
+      <div id="timeline-progress"></div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">2025 — 2029</span>
+        <h3 class="t-role">B.Tech, Computer Science &amp; Engineering</h3>
+        <div class="t-org">Sai University, Chennai</div>
+        <p class="t-desc">Undergraduate coursework spanning software engineering, data structures, algorithms and linear algebra, alongside self-directed exploration of AI and security.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Feb — Mar 2026</span>
+        <h3 class="t-role">FOSS Club Hackathon — "Ctrl C + Ctrl V"</h3>
+        <div class="t-org">Sai University</div>
+        <p class="t-desc">Participated in a fast-paced team hackathon, working on collaborative prototyping and practical problem-solving.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Apr 2026</span>
+        <h3 class="t-role">Agentic AI &amp; Workflow Automation Workshop</h3>
+        <div class="t-org">Sai University — School of Computing &amp; Data Science</div>
+        <p class="t-desc">Hands-on session on building automated agent workflows using n8n.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Jun — Aug 2026</span>
+        <h3 class="t-role">Website Design &amp; Ethical Hacking Internships</h3>
+        <div class="t-org">Internship Studio</div>
+        <p class="t-desc">Two parallel internships — one building and designing websites, the other exploring offensive security fundamentals.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Jun 2026</span>
+        <h3 class="t-role">MANTRA Summer School — Web Dev &amp; Data Analytics</h3>
+        <div class="t-org">Sai University</div>
+        <p class="t-desc">Completed intensive modules in modern web development and data analytics with Power BI.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Jun — Jul 2026</span>
+        <h3 class="t-role">MANTRA Summer School — n8n &amp; Agentic AI (Module 3)</h3>
+        <div class="t-org">Sai University</div>
+        <p class="t-desc">Extended automation and agentic AI skills with a dedicated module on n8n-driven agent workflows.</p>
+      </div>
+      <div class="t-item reveal">
+        <span class="t-dot"></span>
+        <span class="t-year">Aug 2026</span>
+        <h3 class="t-role">Data Engineering Foundations</h3>
+        <div class="t-org">LinkedIn Learning</div>
+        <p class="t-desc">Studied the fundamentals of how modern data systems ingest, move and transform information at scale.</p>
+      </div>
+    </div>
+    </details>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="pad tk-section">
+  <div class="wrap tk-wrap">
+    <div class="tk-head reveal">
+      <p class="eyebrow tk-eyebrow">Toolkit</p>
+      <h2 class="tk-title">Tech Stack</h2>
+      <p class="tk-sub">Tap any tile to see what I use it for — and the projects behind it.</p>
+    </div>
+
+    <div class="tk-app" id="tk-app">
+      <div class="tk-toolbar">
+        <div class="tk-filters" id="tk-filters" role="group" aria-label="Filter technologies by category"></div>
+        <label class="tk-search">
+          <span class="tk-sr">Search technologies</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <input type="search" id="tk-search" placeholder="Search…" autocomplete="off" spellcheck="false">
+        </label>
+      </div>
+      <p class="tk-count" id="tk-count" aria-live="polite"></p>
+
+      <div class="tk-tiles" id="tk-grid" role="list"></div>
+      <div class="tk-empty" id="tk-empty" hidden>
+        <p>No technologies match <strong id="tk-empty-q"></strong>.</p>
+        <button type="button" class="btn btn-ghost" id="tk-reset">Reset filters</button>
+      </div>
+
+      <div class="tk-console" id="tk-console">
+        <button type="button" class="tk-console-head" id="tk-console-toggle" aria-expanded="false" aria-controls="tk-console-body">
+          <span class="tk-console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="tk-console-title">BV / ENGINEERING CONSOLE</span>
+          <span class="tk-console-hint">optional · open to explore with commands</span>
+          <svg class="tk-console-chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+        </button>
+        <div class="tk-console-body" id="tk-console-body" hidden>
+          <div class="tk-term-out" id="tk-term-out" role="log" aria-live="polite" tabindex="-1"></div>
+          <form class="tk-term-form" id="tk-term-form" autocomplete="off">
+            <label for="tk-term-in" class="tk-term-prompt">bv@portfolio:~$</label>
+            <input id="tk-term-in" type="text" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Console command">
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <noscript>
+      <div class="stack-viz">
+        <div class="stack-row"><span class="stack-label">Core</span><div class="stack-chips"><span class="stack-chip">C</span><span class="stack-chip">C++</span><span class="stack-chip">Python</span><span class="stack-chip">JavaScript</span><span class="stack-chip">TypeScript</span></div></div>
+        <div class="stack-row"><span class="stack-label">Web</span><div class="stack-chips"><span class="stack-chip">React</span><span class="stack-chip">Node.js</span><span class="stack-chip">HTML</span><span class="stack-chip">CSS</span></div></div>
+        <div class="stack-row"><span class="stack-label">AI / Data</span><div class="stack-chips"><span class="stack-chip">Python</span><span class="stack-chip">scikit-learn</span><span class="stack-chip">Streamlit</span><span class="stack-chip">Power BI</span></div></div>
+        <div class="stack-row"><span class="stack-label">Systems</span><div class="stack-chips"><span class="stack-chip">WebSockets</span><span class="stack-chip">PostgreSQL</span><span class="stack-chip">Git</span><span class="stack-chip">GitHub</span></div></div>
+        <div class="stack-row"><span class="stack-label">Security</span><div class="stack-chips"><span class="stack-chip">Ethical Hacking</span><span class="stack-chip">Network Security</span><span class="stack-chip">Cybersecurity</span></div></div>
+      </div>
+    </noscript>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<section id="exploring">
+  <div class="wrap" style="padding:44px clamp(20px,5vw,64px) 0;">
+    <p class="eyebrow reveal">Always exploring</p>
+  </div>
+  <div class="marquee" style="padding:24px 0 56px;">
+    <div class="marquee-track" id="marquee-track">
+      <span class="marquee-item"><b>Game Development</b><span class="sep">·</span></span>
+      <span class="marquee-item">Artificial Intelligence<span class="sep">·</span></span>
+      <span class="marquee-item"><b>Cybersecurity</b><span class="sep">·</span></span>
+      <span class="marquee-item">Web Development<span class="sep">·</span></span>
+      <span class="marquee-item"><b>Data Engineering</b><span class="sep">·</span></span>
+      <span class="marquee-item">Algorithms<span class="sep">·</span></span>
+      <span class="marquee-item"><b>Game Development</b><span class="sep">·</span></span>
+      <span class="marquee-item">Artificial Intelligence<span class="sep">·</span></span>
+      <span class="marquee-item"><b>Cybersecurity</b><span class="sep">·</span></span>
+      <span class="marquee-item">Web Development<span class="sep">·</span></span>
+      <span class="marquee-item"><b>Data Engineering</b><span class="sep">·</span></span>
+      <span class="marquee-item">Algorithms<span class="sep">·</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- RESUME CTA -->
+<section class="pad" style="padding-top:110px;">
+  <div class="wrap">
+    <div class="resume-cta reveal">
+      <div>
+        <p class="eyebrow" style="margin-bottom:16px;">Full picture</p>
+        <h3>Want the complete picture?</h3>
+      </div>
+      <a href="assets/Bhargava_Vagathuri_Resume.pdf" download class="btn btn-primary" data-magnetic>View Resume
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="pad">
+  <div class="wrap">
+    <p class="eyebrow reveal">Contact</p>
+    <h2 class="reveal reveal-delay-1">Let's build something worth remembering.</h2>
+    <a class="big-email reveal reveal-delay-2" href="mailto:vbhargava0203@gmail.com" data-cursor="mail">
+      vbhargava0203@gmail.com
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+    </a>
+    <div class="contact-links reveal reveal-delay-3">
+      <a href="#hero">Chennai, India</a>
+      <a href="assets/Bhargava_Vagathuri_Resume.pdf" download>Download Resume</a>
+    </div>
+
+    <div class="linkedin-card reveal reveal-delay-3">
+      <span class="li-badge" aria-hidden="true"><svg class="ico-li " viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-linkedin"/></svg></span>
+      <div class="li-copy">
+        <h3>Connect with me on LinkedIn.</h3>
+        <p>Internships, collaborations, or just a conversation about AI, security and building things.</p>
+      </div>
+      <a class="btn btn-primary" target="_blank" rel="noopener noreferrer" data-linkedin data-magnetic aria-label="View LinkedIn Profile (opens in a new tab)">View LinkedIn Profile
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>
+      </a>
+    </div>
+
+    <form id="contact-form" action="https://formspree.io/f/mbgyjjbq" method="POST" class="contact-form reveal reveal-delay-3" novalidate>
+      <p class="form-lede">Send a message directly using the form below.</p>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="cf-name">Name</label>
+          <input type="text" id="cf-name" name="name" required placeholder="Your full name" autocomplete="name">
+        </div>
+        <div class="form-field">
+          <label for="cf-email">Email</label>
+          <input type="email" id="cf-email" name="email" required placeholder="you@example.com" autocomplete="email">
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="cf-role">I'm reaching out as</label>
+          <select id="cf-role" name="role" required>
+            <option value="" disabled selected>Select one</option>
+            <option>Recruiter / Hiring manager</option>
+            <option>Founder / Collaborator</option>
+            <option>Fellow student / builder</option>
+            <option>Mentor / Educator</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="cf-phone">Phone <span>(optional)</span></label>
+          <input type="tel" id="cf-phone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel">
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="cf-message">Anything else? <span>(optional)</span></label>
+        <textarea id="cf-message" name="message" rows="3" placeholder="A little context helps"></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary" data-magnetic>Send message
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+      <p class="form-status" id="form-status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">BV. — Bhargava Vagathuri</div>
+        <p class="foot-tag">Building digital experiences with code, curiosity and intent.</p>
+      </div>
+      <div class="foot-links">
+        <a href="mailto:vbhargava0203@gmail.com">Email</a>
+        <a target="_blank" rel="noopener noreferrer" data-linkedin aria-label="LinkedIn profile (opens in a new tab)">LinkedIn</a>
+        <a href="#hero">Top</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year">2026</span> Bhargava Vagathuri. Designed + built by Bhargava.</span>
+      <a href="#hero" id="back-top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<!-- CERTIFICATE MODAL -->
+<div class="modal-overlay" id="modal-cert" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap"><img id="modal-cert-img" src="" alt=""></div>
+    <div class="modal-body">
+      <span class="cert-badge" id="modal-cert-badge"></span>
+      <h3 id="modal-cert-title"></h3>
+      <p class="modal-meta" id="modal-cert-meta"></p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — CARTSHARE -->
+
+<div class="modal-overlay" id="modal-project-neuralshift" role="dialog" aria-modal="true" aria-labelledby="neuralshift-title">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close NeuralShift Lab case study">×</button>
+    <div class="modal-image-wrap" style="padding:0;"><img src="assets/projects/neuralshift-mockup.svg" alt="NeuralShift Lab research workflow illustration" style="width:100%;height:260px;object-fit:contain;background:#0d0d10;padding:16px;"></div>
+    <div class="modal-body">
+      <span class="project-tag">Research spotlight · 2026</span>
+      <h3 id="neuralshift-title">NeuralShift Lab</h3>
+      <p class="modal-meta">Understanding machine learning reliability under distribution shift.</p>
+      <div class="modal-grid">
+        <div><h5>The question</h5><p>How reliably can confidence and uncertainty scores identify incorrect image predictions when inputs change? NeuralShift Lab examines accuracy, calibration, error detection and selective prediction together.</p></div>
+        <div><h5>The engineering</h5><p>A Python and PyTorch pipeline for training, controlled image corruptions, uncertainty scoring, paired evaluation and validated reports. Runs record configurations, seeds and checkpoint checksums for reproducibility.</p></div>
+        <div><h5>What makes it special</h5><p>It goes beyond a single accuracy score. Gaussian noise, blur, brightening and contrast reduction put model confidence under pressure, while temperature scaling and MC dropout support controlled comparisons.</p></div>
+        <div><h5>Research in progress</h5><p>A reduced five-seed Fashion-MNIST pilot is documented. In that setting, MC predictive entropy did not outperform maximum-softmax confidence at ranking errors. The broader two-dataset, two-model study remains pending; pilot findings are exploratory.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;"><span class="chip">Python</span><span class="chip">PyTorch</span><span class="chip">Calibration</span><span class="chip">Uncertainty Estimation</span><span class="chip">Reproducibility</span></div>
+      <div class="hero-ctas" style="margin:26px 0 0;opacity:1;animation:none;transform:none;">
+        <a class="btn btn-primary" href="https://github.com/vbhargava0203-glitch/NeuralShift-Lab" target="_blank" rel="noopener" data-magnetic>Explore on GitHub <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="https://github.com/vbhargava0203-glitch/NeuralShift-Lab/blob/master/README.md" target="_blank" rel="noopener">Read the research overview</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-svbg-qr" role="dialog" aria-modal="true" aria-labelledby="svbg-qr-title">
+  <div class="modal-card svbg-qr-modal">
+    <button class="modal-close" data-close-modal aria-label="Close SVBG Labs QR code">×</button>
+    <div class="modal-body"><span class="project-tag">SVBG Labs · In progress</span><h3 id="svbg-qr-title">Scan into what's next.</h3><p class="modal-meta">Synaptic Vector Brain Grid · Created by Bhargava Vagathuri</p>
+      <button type="button" class="svbg-qr-open svbg-modal-toggle" data-svbg-toggle aria-label="Show the SVBG Labs artwork" aria-pressed="false"><img src="assets/svbg-labs-qr.png" width="784" height="784" alt="Full-size SVBG Labs QR code"></button><p class="svbg-toggle-hint">Click the image to switch between the QR code and artwork.</p>
+      <a class="btn btn-ghost" href="assets/svbg-labs-qr.png" download="SVBG-Labs-QR.png">Save QR code ↓</a>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-project-cartshare" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/cartshare-mockup.svg" alt="CartShare app interface" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Product spotlight · 2026</span>
+      <h3>CartShare</h3>
+      <p class="modal-meta">One cart. Every roommate. Zero backtracking.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A shared grocery-cart app that replaces scattered WhatsApp threads and sticky notes with one live cart, visible to everyone in the group in real time.</p></div>
+        <div><h5>Why I built it</h5><p>Splitting groceries with roommates always turned into "wait, did anyone add milk?" — CartShare was built to remove that friction entirely.</p></div>
+        <div><h5>What I learned</h5><p>Designing for real-time shared state, keeping an activity log that's actually useful, and generating a clean, audit-ready receipt at the end of a shop.</p></div>
+        <div><h5>Status</h5><p>In active development.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">Real-time Sync</span>
+        <span class="chip">Activity Log</span>
+        <span class="chip">Shared State</span>
+        <span class="chip">Receipt Generation</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://cartshareweb.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary" id="cartshare-live-link" data-magnetic>Live demo
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://github.com/vbhargava0203-glitch/CartShare" target="_blank" rel="noopener" class="btn btn-ghost" id="cartshare-github-link" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Live demo hosted on Netlify · source on GitHub.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — IMDb MOVIE ANALYTICS -->
+<div class="modal-overlay" id="modal-project-imdb" role="dialog" aria-modal="true" aria-labelledby="imdb-title">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close IMDb Movie Analytics case study">×</button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/imdb-mockup.svg" alt="IMDb Movie Analytics overview illustration" style="width:100%;height:260px;object-fit:contain;background:#0d0d10;padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Data Analytics · 2026</span>
+      <h3 id="imdb-title">IMDb Movie Analytics</h3>
+      <p class="modal-meta">From a movie dataset to an interactive story.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A Python and Streamlit dashboard for exploring IMDb movie data. Summary metrics and Plotly charts cover ratings, genres, votes and worldwide grosses, calculated from the loaded CSV.</p></div>
+        <div><h5>Explore the collection</h5><p>Filter by genre, country, rating range and minimum votes, search by title, and sort results. A separate search form retains selections using Streamlit session state.</p></div>
+        <div><h5>Behind the analysis</h5><p>Pandas prepares the data for filtering and visualization. Dataset inspection exposes sample rows, columns, data types and missing values, while preserving the original source for comparison.</p></div>
+        <div><h5>Try it live</h5><p>Open the hosted Streamlit app to explore the dashboard, or inspect the source and reusable data-processing functions on GitHub. CSV upload is supported for loading a dataset.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Streamlit</span><span class="chip">Plotly</span><span class="chip">Data Visualization</span></div>
+      <div class="hero-ctas" style="margin:26px 0 0;opacity:1;animation:none;transform:none;">
+        <a href="https://imdbmovieanalyticsappbybhargava.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary" data-magnetic>Live demo <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://github.com/vbhargava0203-glitch/IMDb_Movie_Analytics_Streamlit" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px;color:var(--text-faint);margin-top:14px;">Live demo hosted on Streamlit · source on GitHub.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — AI ENGINEERING INTELLIGENCE -->
+<div class="modal-overlay" id="modal-project-aiei" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/ai-engineering-intelligence-mockup.svg" alt="AI Engineering Intelligence dashboard mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Personal Project · 2026</span>
+      <h3>AI Engineering Intelligence</h3>
+      <p class="modal-meta">Turning GitHub engineering activity into actionable intelligence.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A data-driven engineering analytics platform: enter a public GitHub repository URL and it collects stars, forks, open issues, contributors, commits and pull requests through the GitHub API, stores it in PostgreSQL, and runs it through an ML model that classifies the repository's risk level as low, medium or high.</p></div>
+        <div><h5>Why I built it</h5><p>To explore how raw GitHub activity — commits, churn, contributor spread — could be turned into a measurable signal about a repository's health, instead of just isolated numbers on a profile page.</p></div>
+        <div><h5>What I learned</h5><p>Building a full data pipeline end to end: GitHub API collection, a relational schema for engineering metrics, training and serving a scikit-learn risk model, and visualizing all of it in an interactive Streamlit dashboard with Plotly.</p></div>
+        <div><h5>Status</h5><p>Core pipeline, ML risk scoring and dashboard are implemented; authentication, scheduled collection and cloud deployment are planned next.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">Python</span>
+        <span class="chip">GitHub API</span>
+        <span class="chip">PostgreSQL</span>
+        <span class="chip">Scikit-learn</span>
+        <span class="chip">Streamlit</span>
+        <span class="chip">Plotly</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://github.com/vbhargava0203-glitch/AI-Engineering-Intelligence" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Source code only — no hosted live demo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — MINI VIDEO STREAMING PLATFORM -->
+<div class="modal-overlay" id="modal-project-vsp" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/video-streaming-mockup.svg" alt="Mini Video Streaming Platform player mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Personal Project · 2026</span>
+      <h3>Mini Video Streaming Platform</h3>
+      <p class="modal-meta">A YouTube/Twitch-style streaming pipeline, built from scratch.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>An end-to-end video streaming pipeline with zero third-party streaming SDKs: chunked resumable uploads, an FFmpeg transcoding step that generates multiple renditions, and adaptive bitrate delivery over HLS through a vendored hls.js player.</p></div>
+        <div><h5>Why I built it</h5><p>Most portfolio projects are CRUD apps with a database — this one processes binary data, runs a background transcoding pipeline, and streams video the way real platforms do, in the media-infrastructure territory most web developers never touch.</p></div>
+        <div><h5>What I learned</h5><p>Splitting and reassembling large files client- and server-side, probing source resolution with ffprobe to avoid upscaling, building an HLS master + variant playlist structure, and implementing manual HTTP 206 range requests for scrubbing.</p></div>
+        <div><h5>Status</h5><p>Core pipeline works end to end and is demo-ready; a real job queue, Redis-backed tracking and CDN caching are the next steps for production load.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">Node.js / Express</span>
+        <span class="chip">FFmpeg / ffprobe</span>
+        <span class="chip">HLS Streaming</span>
+        <span class="chip">Chunked Uploads</span>
+        <span class="chip">Multer</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://github.com/vbhargava0203-glitch/video-streaming-platform" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Source code only — no hosted live demo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — ORBITAL999 -->
+<div class="modal-overlay" id="modal-project-orbital" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/orbital999-mockup.svg" alt="Orbital999 crisis command center mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Personal Project · 2026</span>
+      <h3>Orbital999 — Crisis Intelligence Platform</h3>
+      <p class="modal-meta">A real-time command center for disaster monitoring and response coordination.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A map-centric operations platform that models a live crisis: 22+ incidents, 32 emergency resources and 16 pieces of infrastructure tracked on an interactive MapLibre map, with a heatmap layer, dispatchable units, and a six-scenario simulation engine (cyclone, flood, earthquake and more) that ticks the situation forward over time.</p></div>
+        <div><h5>Why I built it</h5><p>To see whether I could design and ship a genuinely complex, data-dense interface — the kind of tool an emergency operations team would actually use — entirely client-side, with realistic-feeling state instead of a handful of static demo records.</p></div>
+        <div><h5>What I learned</h5><p>Structuring a large React + TypeScript app around a central simulation clock, rendering thousands of map interactions performantly with MapLibre GL, building an analytics layer with Recharts, and designing a command palette (⌘K) for power-user navigation.</p></div>
+        <div><h5>Status</h5><p>Core simulation, map, dispatch and analytics are complete and demo-ready; a real backend and live data feeds are the natural next step beyond the current in-browser simulation.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">React + TypeScript</span>
+        <span class="chip">MapLibre GL</span>
+        <span class="chip">Recharts</span>
+        <span class="chip">Vite</span>
+        <span class="chip">Tailwind CSS</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://orbital999.netlify.app/" target="_blank" rel="noopener" class="btn btn-primary" data-magnetic>Live demo
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a href="https://github.com/vbhargava0203-glitch/Orbital999" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Live demo hosted on Netlify · source on GitHub.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — SYNCSPACE -->
+<div class="modal-overlay" id="modal-project-syncspace" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/syncspace-mockup.svg" alt="SyncSpace collaborative editor mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Personal Project · 2026</span>
+      <h3>SyncSpace — Real-Time Collaborative Editor</h3>
+      <p class="modal-meta">A distributed-systems take on Google Docs, built from first principles.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A real-time collaborative text editor where multiple people can edit the same document at once with no lost keystrokes and no manual conflict resolution, using Yjs CRDTs for conflict-free merging, synced live over WebSockets through a Hocuspocus backend, with each collaborator's cursor and selection visible to everyone else.</p></div>
+        <div><h5>Why I built it</h5><p>Real-time collaboration looks simple from the outside but hides genuinely hard distributed-systems problems — conflict resolution, offline edits, reconnection — and I wanted to understand and implement that machinery myself rather than just consume it as a library feature.</p></div>
+        <div><h5>What I learned</h5><p>How CRDTs resolve concurrent edits without a central lock, wiring Yjs Awareness for live cursor presence, caching documents offline in IndexedDB so edits survive a dropped connection, and persisting rooms server-side with SQLite.</p></div>
+        <div><h5>Status</h5><p>Core editing, live cursors and offline-first sync are working end to end; richer formatting and permissioned rooms are the next additions.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">React + TypeScript</span>
+        <span class="chip">Yjs CRDTs</span>
+        <span class="chip">Hocuspocus</span>
+        <span class="chip">WebSockets</span>
+        <span class="chip">IndexedDB</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://github.com/vbhargava0203-glitch/syncspace-realtime-collaborative-editor" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Source code only — no hosted live demo.</p>
+    </div>
+  </div>
+</div>
+
+<!-- PROJECT MODAL — TITANIC SURVIVAL PREDICTION -->
+<!-- PROJECT MODAL — NEXORA -->
+<div class="modal-overlay" id="modal-project-nexora" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/nexora-mockup.svg" alt="Nexora event discovery and digital pass mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">SVBG Labs · 2026</span>
+      <h3>Nexora — Where Campus Comes Alive</h3>
+      <p class="modal-meta">A premium, dependency-free event discovery and registration experience for a university festival.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>A full campus-festival web app: searchable and filterable event discovery, detailed event pages with schedules and venues, a guided four-step registration flow with inline validation, a digital event pass with a downloadable printable ticket, a custom campus map, a featured-event countdown, and a front-end analytics preview — all built with plain HTML5, CSS3 and vanilla JavaScript, no framework or build step.</p></div>
+        <div><h5>Why I built it</h5><p>To prove a genuinely polished, production-feeling product doesn't need a framework — and to build the kind of registration experience I wished college fests actually had, under my own studio, SVBG Labs.</p></div>
+        <div><h5>What I learned</h5><p>Structuring a multi-step form with real validation (capacity, duplicates, team limits) in plain JS, designing an accessible reveal-on-scroll system without animation libraries, and building a self-contained printable HTML ticket.</p></div>
+        <div><h5>Status</h5><p>Fully functional as a front-end demo with localStorage persistence for registrations, favorites and theme; a real backend, capacity checks and email confirmation are the natural next step.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">HTML5</span>
+        <span class="chip">CSS3</span>
+        <span class="chip">Vanilla JavaScript</span>
+        <span class="chip">Web Storage API</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://nexora-cfzb.onrender.com/" target="_blank" rel="noopener" class="btn btn-primary" data-magnetic>Live demo <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://github.com/vbhargava0203-glitch/Nexora" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Live demo hosted on Render · source on GitHub.</p>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modal-project-titanic" role="dialog" aria-modal="true">
+  <div class="modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-image-wrap" style="padding:0;">
+      <img src="assets/projects/titanic-mockup.svg" alt="Titanic Survival Prediction model comparison mockup" style="width:100%; height:260px; object-fit:contain; border-radius:0; box-shadow:none; background:#0d0d10; padding:16px;">
+    </div>
+    <div class="modal-body">
+      <span class="project-tag">Personal Project · 2026</span>
+      <h3>Titanic Survival Prediction</h3>
+      <p class="modal-meta">The classic ML benchmark, done with proper model comparison.</p>
+      <div class="modal-grid">
+        <div><h5>What it is</h5><p>An end-to-end classification project on the Titanic passenger dataset: cleaning and engineering features from class, sex, age, fare and family size, then training and comparing five models — Logistic Regression, Decision Tree, Random Forest, Gradient Boosting and a neural network — on accuracy, precision, recall, F1 and ROC-AUC.</p></div>
+        <div><h5>Why I built it</h5><p>It's the most well-trodden dataset in machine learning, which made it the right place to focus on doing the fundamentals properly — feature engineering, avoiding leakage, and honest model comparison — instead of novelty.</p></div>
+        <div><h5>What I learned</h5><p>How different model families trade off bias and variance on the same tabular data, the value of comparing several metrics rather than accuracy alone, and packaging the winning model behind an interactive Streamlit input form for live predictions.</p></div>
+        <div><h5>Status</h5><p>All five models are trained, compared and the best performer is served through the dashboard; next is hyperparameter tuning and SHAP-based explainability.</p></div>
+      </div>
+      <div class="tech-row" style="margin-top:22px;">
+        <span class="chip">Python</span>
+        <span class="chip">Pandas</span>
+        <span class="chip">Scikit-learn</span>
+        <span class="chip">Streamlit</span>
+      </div>
+      <div class="hero-ctas" style="margin:26px 0 0; opacity:1; animation:none; transform:none;">
+        <a href="https://titanic-survival-prediction-bhgv.streamlit.app/" target="_blank" rel="noopener" class="btn btn-primary" data-magnetic>Live demo <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a href="https://github.com/vbhargava0203-glitch/Titanic-Survival-Prediction" target="_blank" rel="noopener" class="btn btn-ghost" data-magnetic>GitHub repo</a>
+      </div>
+      <p style="font-size:11.5px; color:var(--text-faint); margin-top:14px;">Live demo hosted on Streamlit · source on GitHub.</p>
+    </div>
+  </div>
+</div>
+
+<!-- TECH DETAIL (filled by js/toolkit.js) -->
+<div class="modal-overlay" id="modal-tech" role="dialog" aria-modal="true" aria-labelledby="tk-m-title">
+  <div class="modal-card tk-modal-card">
+    <button class="modal-close" data-close-modal aria-label="Close">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+    </button>
+    <div class="modal-body" id="tk-modal-body" tabindex="-1"></div>
+  </div>
+</div>
+
+<script src="js/main.js?v=20261205-update"></script>
+<script src="js/tech-icons.js?v=20261205-update"></script>
+<script src="js/toolkit.js?v=20261205-update"></script>
+<script src="js/beat-me.js?v=20261205-update"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151b"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="glow4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#a7b0ff"/>
+    </linearGradient>
+    <filter id="soft4" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="dotgrid4" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff"/>
+    </pattern>
+    <radialGradient id="vignette4" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg4)"/>
+  <circle cx="980" cy="120" r="360" fill="url(#glow4)"/>
+  <circle cx="120" cy="700" r="260" fill="url(#glow4)"/>
+
+  <!-- ============ LEFT: SHARED CART WINDOW ============ -->
+  <g filter="url(#soft4)">
+    <rect x="70" y="90" width="620" height="600" rx="20" fill="#101014" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="70" y="90" width="620" height="56" rx="20" fill="#16161c"/>
+    <rect x="70" y="122" width="620" height="24" fill="#16161c"/>
+    <circle cx="102" cy="118" r="6" fill="#ff6159" opacity="0.7"/>
+    <circle cx="124" cy="118" r="6" fill="#ffbd2e" opacity="0.7"/>
+    <circle cx="146" cy="118" r="6" fill="#28c93f" opacity="0.7"/>
+    <text x="380" y="123" text-anchor="middle" fill="#9a9aa3" font-size="14" letter-spacing="0.5">CartShare — Flat 4B</text>
+
+    <!-- avatar row -->
+    <circle cx="118" cy="188" r="16" fill="#7c8cff" opacity="0.9"/>
+    <text x="118" y="193" text-anchor="middle" fill="#0a0a0d" font-size="13" font-weight="700">B</text>
+    <circle cx="150" cy="188" r="16" fill="#a7b0ff" opacity="0.55"/>
+    <text x="150" y="193" text-anchor="middle" fill="#0a0a0d" font-size="13" font-weight="700">R</text>
+    <circle cx="182" cy="188" r="16" fill="#a7b0ff" opacity="0.35"/>
+    <text x="182" y="193" text-anchor="middle" fill="#0a0a0d" font-size="13" font-weight="700">S</text>
+    <text x="612" y="193" text-anchor="end" fill="#67676f" font-size="12">3 in this cart</text>
+
+    <!-- cart items -->
+    <g>
+      <rect x="102" y="222" width="556" height="70" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <circle cx="130" cy="257" r="11" fill="none" stroke="#5fd97a" stroke-width="2"/>
+      <path d="M124 257 l4 4 8-8" stroke="#5fd97a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="154" y="250" fill="#f3f3f6" font-size="15.5" font-weight="600" text-decoration="line-through" opacity="0.5">Milk (2L)</text>
+      <text x="154" y="270" fill="#67676f" font-size="12">added by Bhargava</text>
+      <text x="612" y="262" text-anchor="end" fill="#67676f" font-size="13">₹98</text>
+
+      <rect x="102" y="302" width="556" height="70" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <circle cx="130" cy="337" r="11" fill="none" stroke="#67676f" stroke-width="2"/>
+      <text x="154" y="330" fill="#f3f3f6" font-size="15.5" font-weight="600">Bread — whole wheat</text>
+      <text x="154" y="350" fill="#67676f" font-size="12">added by Rhea</text>
+      <text x="612" y="342" text-anchor="end" fill="#e6e6ea" font-size="13" font-weight="600">₹55</text>
+
+      <rect x="102" y="382" width="556" height="70" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <circle cx="130" cy="417" r="11" fill="none" stroke="#67676f" stroke-width="2"/>
+      <text x="154" y="410" fill="#f3f3f6" font-size="15.5" font-weight="600">Dish soap</text>
+      <text x="154" y="430" fill="#67676f" font-size="12">added by Sam</text>
+      <text x="612" y="422" text-anchor="end" fill="#e6e6ea" font-size="13" font-weight="600">₹120</text>
+
+      <rect x="102" y="462" width="556" height="70" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <circle cx="130" cy="497" r="11" fill="none" stroke="#67676f" stroke-width="2"/>
+      <text x="154" y="490" fill="#f3f3f6" font-size="15.5" font-weight="600">Eggs (12 pack)</text>
+      <text x="154" y="510" fill="#67676f" font-size="12">added by Bhargava</text>
+      <text x="612" y="502" text-anchor="end" fill="#e6e6ea" font-size="13" font-weight="600">₹84</text>
+    </g>
+
+    <!-- add item input -->
+    <rect x="102" y="550" width="556" height="48" rx="12" fill="none" stroke="#7c8cff" stroke-opacity="0.4" stroke-dasharray="5 6"/>
+    <text x="380" y="580" text-anchor="middle" fill="#a7b0ff" font-size="14" font-weight="600">+ Add item to cart</text>
+
+    <!-- total -->
+    <line x1="102" y1="618" x2="658" y2="618" stroke="#1c1c22" stroke-width="1.5"/>
+    <text x="102" y="650" fill="#9a9aa3" font-size="14" font-weight="600">Running total</text>
+    <text x="658" y="650" text-anchor="end" fill="#f3f3f6" font-size="22" font-weight="700">₹357</text>
+  </g>
+
+  <!-- ============ RIGHT: ACTIVITY LOG + RECEIPT CARD ============ -->
+  <g filter="url(#soft4)">
+    <rect x="740" y="170" width="392" height="440" rx="20" fill="#131319" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="772" y="222" fill="#f3f3f6" font-size="20" font-weight="700">Activity log</text>
+    <text x="772" y="248" fill="#67676f" font-size="13">Live · updates in real time</text>
+
+    <g font-size="12.5">
+      <circle cx="780" cy="284" r="4" fill="#7c8cff"/>
+      <text x="794" y="288" fill="#e6e6ea">Bhargava checked off <tspan font-weight="600">Milk</tspan></text>
+      <text x="1100" y="288" text-anchor="end" fill="#67676f" font-size="11">2m</text>
+
+      <circle cx="780" cy="316" r="4" fill="#7c8cff"/>
+      <text x="794" y="320" fill="#e6e6ea">Sam added <tspan font-weight="600">Dish soap</tspan></text>
+      <text x="1100" y="320" text-anchor="end" fill="#67676f" font-size="11">9m</text>
+
+      <circle cx="780" cy="348" r="4" fill="#7c8cff"/>
+      <text x="794" y="352" fill="#e6e6ea">Rhea added <tspan font-weight="600">Bread</tspan></text>
+      <text x="1100" y="352" text-anchor="end" fill="#67676f" font-size="11">14m</text>
+
+      <circle cx="780" cy="380" r="4" fill="#7c8cff"/>
+      <text x="794" y="384" fill="#e6e6ea">Bhargava added <tspan font-weight="600">Eggs</tspan></text>
+      <text x="1100" y="384" text-anchor="end" fill="#67676f" font-size="11">21m</text>
+
+      <circle cx="780" cy="412" r="4" fill="#7c8cff" opacity="0.5"/>
+      <text x="794" y="416" fill="#67676f">Cart created by Bhargava</text>
+      <text x="1100" y="416" text-anchor="end" fill="#67676f" font-size="11">1h</text>
+    </g>
+
+    <line x1="772" y1="444" x2="1100" y2="444" stroke="#1c1c22" stroke-width="1.5"/>
+
+    <text x="772" y="478" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">RECEIPT PREVIEW</text>
+    <rect x="772" y="490" width="328" height="86" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="790" y="514" fill="#e6e6ea" font-size="12.5">4 items · 3 contributors</text>
+    <rect x="790" y="528" width="292" height="8" rx="4" fill="#1c1c22"/>
+    <rect x="790" y="528" width="292" height="8" rx="4" fill="#1c1c22"/>
+    <text x="790" y="558" fill="#67676f" font-size="11.5">Split evenly · ₹119 per person</text>
+
+    <rect x="772" y="588" width="328" height="50" rx="12" fill="url(#btn4)"/>
+    <text x="936" y="618" text-anchor="middle" fill="#0a0a0d" font-size="15" font-weight="700">Generate receipt</text>
+  </g>
+
+  <path d="M700 380 C 715 380, 720 380, 738 380" stroke="#7c8cff" stroke-width="2" stroke-dasharray="3 6" opacity="0.5" fill="none"/>
+
+  <rect width="1200" height="780" fill="url(#dotgrid4)" opacity="0.03" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="780" fill="url(#vignette4)"/>
+</svg>

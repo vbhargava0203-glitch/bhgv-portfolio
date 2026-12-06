@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#171721"/><stop offset="1" stop-color="#0a0a0d"/></linearGradient><radialGradient id="glow"><stop stop-color="#7c8cff" stop-opacity=".16"/><stop offset="1" stop-color="#7c8cff" stop-opacity="0"/></radialGradient></defs>
+  <rect width="1200" height="780" fill="url(#bg)"/><ellipse cx="900" cy="180" rx="520" ry="390" fill="url(#glow)"/>
+  <rect x="58" y="48" width="1084" height="680" rx="24" fill="#101014" stroke="#30303c"/>
+  <path d="M58 108H1142" stroke="#30303c"/><circle cx="90" cy="78" r="6" fill="#555560"/><circle cx="114" cy="78" r="6" fill="#555560"/><circle cx="138" cy="78" r="6" fill="#7c8cff"/>
+  <text x="180" y="85" fill="#a2a2ae" font-size="18">IMDb / movie analytics</text>
+  <text x="100" y="163" fill="#7c8cff" font-size="16" letter-spacing="4">EXPLORE THE STORIES BEHIND THE MOVIES</text>
+  <text x="98" y="230" fill="#f3f3f6" font-size="53" font-weight="600" letter-spacing="-2">IMDb Movie Analytics</text>
+  <text x="100" y="275" fill="#9a9aa3" font-size="22">Interactive exploration. Insights from the loaded dataset.</text>
+  <rect x="100" y="310" width="246" height="316" rx="16" fill="#17171f" stroke="#30303c"/>
+  <text x="124" y="350" fill="#a7b0ff" font-size="16" letter-spacing="2">MOVIE EXPLORER</text>
+  <g font-size="20" fill="#c6c6d2"><text x="124" y="404">Genre</text><text x="124" y="461">Country</text><text x="124" y="518">Rating range</text><text x="124" y="575">Minimum votes</text></g>
+  <g fill="none" stroke="#7c8cff" stroke-width="2"><path d="m305 394 7 7 7-7m-14 57 7 7 7-7"/><path d="M124 535H320"/><circle cx="190" cy="535" r="5" fill="#7c8cff"/><path d="M124 592H320"/></g>
+  <rect x="370" y="310" width="730" height="80" rx="14" fill="#191b2b" stroke="#41466a"/>
+  <text x="395" y="342" fill="#a7b0ff" font-size="14" letter-spacing="2">DATA-DRIVEN SUMMARY</text>
+  <text x="395" y="371" fill="#f3f3f6" font-size="20">Movie count · Average rating · Highest rating · Votes</text>
+  <rect x="370" y="412" width="350" height="214" rx="14" fill="#17171f" stroke="#30303c"/>
+  <text x="395" y="449" fill="#f3f3f6" font-size="22">Discover patterns</text>
+  <g fill="#7c8cff"><rect x="395" y="477" width="230" height="12" rx="5" opacity=".9"/><rect x="395" y="503" width="185" height="12" rx="5" opacity=".65"/><rect x="395" y="529" width="135" height="12" rx="5" opacity=".4"/></g>
+  <text x="395" y="584" fill="#9a9aa3" font-size="17">Genres · Ratings · Box office</text>
+  <rect x="742" y="412" width="358" height="214" rx="14" fill="#17171f" stroke="#30303c"/>
+  <text x="767" y="449" fill="#f3f3f6" font-size="22">Look closer</text>
+  <g stroke="#383844"><path d="M767 480H1075M767 513H1075M767 546H1075M767 579H1075M854 470V585M975 470V585"/></g>
+  <text x="100" y="678" fill="#7e7e8d" font-size="17">Python · Pandas · Streamlit · Plotly</text>
+  <text x="1100" y="678" fill="#7e7e8d" font-size="17" text-anchor="end">Dashboard concept / 2026</text>
+</svg>

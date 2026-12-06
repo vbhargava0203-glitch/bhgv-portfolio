@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151b"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="glow6" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn6" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#a7b0ff"/>
+    </linearGradient>
+    <filter id="soft6" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="dotgrid6" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff"/>
+    </pattern>
+    <radialGradient id="vignette6" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg6)"/>
+  <circle cx="980" cy="120" r="360" fill="url(#glow6)"/>
+  <circle cx="120" cy="700" r="260" fill="url(#glow6)"/>
+
+  <!-- ============ LEFT: MODEL COMPARISON WINDOW ============ -->
+  <g filter="url(#soft6)">
+    <rect x="70" y="90" width="620" height="600" rx="20" fill="#101014" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="70" y="90" width="620" height="56" rx="20" fill="#16161c"/>
+    <rect x="70" y="122" width="620" height="24" fill="#16161c"/>
+    <circle cx="102" cy="118" r="6" fill="#ff6159" opacity="0.7"/>
+    <circle cx="124" cy="118" r="6" fill="#ffbd2e" opacity="0.7"/>
+    <circle cx="146" cy="118" r="6" fill="#28c93f" opacity="0.7"/>
+    <text x="380" y="123" text-anchor="middle" fill="#9a9aa3" font-size="14" letter-spacing="0.5">Titanic Survival — Streamlit</text>
+
+    <!-- model comparison table -->
+    <text x="102" y="182" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">MODEL COMPARISON · F1 SCORE</text>
+    <g font-size="13">
+      <text x="102" y="212" fill="#e6e6ea">Gradient Boosting</text>
+      <rect x="300" y="200" width="358" height="14" rx="7" fill="#1c1c22"/>
+      <rect x="300" y="200" width="298" height="14" rx="7" fill="url(#btn6)"/>
+      <text x="670" y="211" text-anchor="end" fill="#f3f3f6" font-weight="700">0.83</text>
+      <text x="300" y="196" fill="#5fd97a" font-size="10" font-weight="700" letter-spacing="0.06em">BEST</text>
+
+      <text x="102" y="246" fill="#e6e6ea">Random Forest</text>
+      <rect x="300" y="234" width="358" height="14" rx="7" fill="#1c1c22"/>
+      <rect x="300" y="234" width="284" height="14" rx="7" fill="#7c8cff" opacity="0.8"/>
+      <text x="670" y="245" text-anchor="end" fill="#f3f3f6" font-weight="700">0.79</text>
+
+      <text x="102" y="280" fill="#e6e6ea">ANN (MLP)</text>
+      <rect x="300" y="268" width="358" height="14" rx="7" fill="#1c1c22"/>
+      <rect x="300" y="268" width="272" height="14" rx="7" fill="#7c8cff" opacity="0.6"/>
+      <text x="670" y="279" text-anchor="end" fill="#9a9aa3" font-weight="700">0.76</text>
+
+      <text x="102" y="314" fill="#e6e6ea">Logistic Regression</text>
+      <rect x="300" y="302" width="358" height="14" rx="7" fill="#1c1c22"/>
+      <rect x="300" y="302" width="260" height="14" rx="7" fill="#7c8cff" opacity="0.45"/>
+      <text x="670" y="313" text-anchor="end" fill="#9a9aa3" font-weight="700">0.73</text>
+
+      <text x="102" y="348" fill="#e6e6ea">Decision Tree</text>
+      <rect x="300" y="336" width="358" height="14" rx="7" fill="#1c1c22"/>
+      <rect x="300" y="336" width="238" height="14" rx="7" fill="#7c8cff" opacity="0.3"/>
+      <text x="670" y="347" text-anchor="end" fill="#67676f" font-weight="700">0.68</text>
+    </g>
+
+
+    <line x1="102" y1="378" x2="658" y2="378" stroke="#1c1c22" stroke-width="1.5"/>
+
+    <!-- passenger input form -->
+    <text x="102" y="408" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">PASSENGER INPUT</text>
+    <g font-size="12.5">
+      <rect x="102" y="420" width="170" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="116" y="438" fill="#67676f" font-size="10.5">CLASS</text>
+      <text x="116" y="456" fill="#e6e6ea" font-weight="600">1st</text>
+
+      <rect x="284" y="420" width="170" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="298" y="438" fill="#67676f" font-size="10.5">SEX</text>
+      <text x="298" y="456" fill="#e6e6ea" font-weight="600">Female</text>
+
+      <rect x="466" y="420" width="192" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="480" y="438" fill="#67676f" font-size="10.5">AGE</text>
+      <text x="480" y="456" fill="#e6e6ea" font-weight="600">29</text>
+
+      <rect x="102" y="476" width="170" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="116" y="494" fill="#67676f" font-size="10.5">FARE</text>
+      <text x="116" y="512" fill="#e6e6ea" font-weight="600">£71.28</text>
+
+      <rect x="284" y="476" width="170" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="298" y="494" fill="#67676f" font-size="10.5">FAMILY ABOARD</text>
+      <text x="298" y="512" fill="#e6e6ea" font-weight="600">1</text>
+
+      <rect x="466" y="476" width="192" height="44" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="480" y="494" fill="#67676f" font-size="10.5">EMBARKED</text>
+      <text x="480" y="512" fill="#e6e6ea" font-weight="600">Southampton</text>
+    </g>
+
+    <rect x="102" y="546" width="556" height="50" rx="12" fill="url(#btn6)"/>
+    <text x="380" y="576" text-anchor="middle" fill="#0a0a0d" font-size="15" font-weight="700">Predict survival</text>
+  </g>
+
+  <!-- ============ RIGHT: PREDICTION RESULT CARD ============ -->
+  <g filter="url(#soft6)">
+    <rect x="740" y="170" width="392" height="440" rx="20" fill="#131319" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="772" y="222" fill="#f3f3f6" font-size="20" font-weight="700">Prediction</text>
+    <text x="772" y="248" fill="#67676f" font-size="13">Gradient Boosting · selected by F1</text>
+
+    <circle cx="936" cy="358" r="88" fill="none" stroke="#1c1c22" stroke-width="16"/>
+    <circle cx="936" cy="358" r="88" fill="none" stroke="url(#btn6)" stroke-width="16" stroke-linecap="round"
+      stroke-dasharray="470 553" transform="rotate(-90 936 358)"/>
+    <text x="936" y="348" text-anchor="middle" fill="#f3f3f6" font-size="30" font-weight="700">SURVIVED</text>
+    <text x="936" y="376" text-anchor="middle" fill="#67676f" font-size="12">confidence · 85%</text>
+
+    <text x="772" y="474" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">TOP FACTORS</text>
+    <rect x="772" y="486" width="328" height="8" rx="4" fill="#1c1c22"/>
+    <rect x="772" y="486" width="268" height="8" rx="4" fill="#7c8cff"/>
+    <text x="772" y="510" fill="#67676f" font-size="11.5">Sex — female</text>
+
+    <rect x="772" y="528" width="328" height="8" rx="4" fill="#1c1c22"/>
+    <rect x="772" y="528" width="196" height="8" rx="4" fill="#7c8cff" opacity="0.7"/>
+    <text x="772" y="552" fill="#67676f" font-size="11.5">Passenger class — 1st</text>
+
+    <rect x="772" y="570" width="328" height="46" rx="10" fill="#28c93f" opacity="0.1"/>
+    <circle cx="794" cy="593" r="9" fill="none" stroke="#5fd97a" stroke-width="2"/>
+    <path d="M789 593 l4 4 8-8" stroke="#5fd97a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="812" y="598" fill="#5fd97a" font-size="12.5" font-weight="600">Model saved with Joblib</text>
+  </g>
+
+  <path d="M700 380 C 715 380, 720 380, 738 380" stroke="#7c8cff" stroke-width="2" stroke-dasharray="3 6" opacity="0.5" fill="none"/>
+
+  <rect width="1200" height="780" fill="url(#dotgrid6)" opacity="0.03" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="780" fill="url(#vignette6)"/>
+</svg>

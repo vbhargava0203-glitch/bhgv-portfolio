@@ -1,0 +1,25 @@
+BHARGAVA VAGATHURI — PORTFOLIO
+
+1. Extract the complete ZIP into a folder.
+2. Double-click index.html to open the portfolio in Chrome, Edge or Firefox.
+
+No installation, build command or local server is required. Keep the assets,
+css and js folders beside index.html.
+
+Included updates:
+- View all projects below the carousel, with all 9 case studies.
+- NeuralShift Lab and CartShare spotlight cards.
+- Updated year-in-review text, with expandable earlier milestones.
+- SVBG Labs in-progress showcase and original QR code.
+- Click the QR image to show the supplied artwork; click again to show the QR.
+- Principles / The way I think section removed.
+
+External links, Google Fonts and the live GitHub contribution graphic use the
+internet. The portfolio and its local interactions open directly from index.html.
+
+November 9 update:
+- IMDb Movie Analytics replaces College Event Registration.
+- IMDb, Nexora and Titanic Survival Prediction include live demo links.
+- Personal SVBG wording now says Founding SVBG.
+
+December 5: Updated QR and ML resume. Contact form sends through Formspree and requires internet.

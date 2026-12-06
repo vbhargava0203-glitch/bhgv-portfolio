@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151b"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="glow7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn7" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#a7b0ff"/>
+    </linearGradient>
+    <linearGradient id="map7" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#12141c"/>
+      <stop offset="100%" stop-color="#0a0b10"/>
+    </linearGradient>
+    <radialGradient id="heat7" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff5c5c" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ff5c5c" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft7" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="dotgrid7" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff"/>
+    </pattern>
+    <radialGradient id="vignette7" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.3"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg7)"/>
+  <circle cx="980" cy="120" r="360" fill="url(#glow7)"/>
+  <circle cx="120" cy="700" r="260" fill="url(#glow7)"/>
+
+  <!-- ============ LEFT: LIVE MAP WINDOW ============ -->
+  <g filter="url(#soft7)">
+    <rect x="70" y="90" width="620" height="600" rx="20" fill="#101014" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="70" y="90" width="620" height="56" rx="20" fill="#16161c"/>
+    <rect x="70" y="122" width="620" height="24" fill="#16161c"/>
+    <circle cx="102" cy="118" r="6" fill="#ff6159" opacity="0.7"/>
+    <circle cx="124" cy="118" r="6" fill="#ffbd2e" opacity="0.7"/>
+    <circle cx="146" cy="118" r="6" fill="#28c93f" opacity="0.7"/>
+    <text x="380" y="123" text-anchor="middle" fill="#9a9aa3" font-size="14" letter-spacing="0.5">ORBITAL — Meridian Command</text>
+
+    <!-- map canvas -->
+    <rect x="102" y="172" width="556" height="336" rx="14" fill="url(#map7)"/>
+    <g stroke="#ffffff" stroke-opacity="0.05" stroke-width="1">
+      <line x1="102" y1="228" x2="658" y2="228"/><line x1="102" y1="284" x2="658" y2="284"/>
+      <line x1="102" y1="340" x2="658" y2="340"/><line x1="102" y1="396" x2="658" y2="396"/>
+      <line x1="195" y1="172" x2="195" y2="508"/><line x1="288" y1="172" x2="288" y2="508"/>
+      <line x1="381" y1="172" x2="381" y2="508"/><line x1="474" y1="172" x2="474" y2="508"/>
+      <line x1="567" y1="172" x2="567" y2="508"/>
+    </g>
+    <!-- river / coastline -->
+    <path d="M102 340 C 220 300, 300 400, 420 360 S 560 300, 658 330" stroke="#2a3f5c" stroke-width="10" fill="none" opacity="0.6"/>
+    <!-- heat zone -->
+    <circle cx="330" cy="300" r="90" fill="url(#heat7)"/>
+    <!-- incident markers -->
+    <circle cx="330" cy="300" r="9" fill="#ff5c5c" stroke="#0a0a0d" stroke-width="2"/>
+    <circle cx="330" cy="300" r="15" fill="none" stroke="#ff5c5c" stroke-width="1.5" opacity="0.6"/>
+    <circle cx="420" cy="250" r="7" fill="#ffbd2e" stroke="#0a0a0d" stroke-width="2"/>
+    <circle cx="230" cy="380" r="7" fill="#ffbd2e" stroke="#0a0a0d" stroke-width="2"/>
+    <circle cx="500" cy="360" r="6" fill="#5fd97a" stroke="#0a0a0d" stroke-width="2"/>
+    <circle cx="180" cy="230" r="6" fill="#5fd97a" stroke="#0a0a0d" stroke-width="2"/>
+    <!-- resource unit en route -->
+    <g transform="translate(400,300)">
+      <path d="M-6 -6 L6 0 L-6 6 Z" fill="#7c8cff"/>
+    </g>
+    <path d="M400 300 L330 300" stroke="#7c8cff" stroke-width="1.5" stroke-dasharray="3 4" opacity="0.7"/>
+
+    <!-- layer toggles -->
+    <g font-size="10.5" font-weight="700">
+      <rect x="116" y="186" width="74" height="24" rx="12" fill="#7c8cff" opacity="0.85"/>
+      <text x="153" y="202" text-anchor="middle" fill="#0a0a0d">INCIDENTS</text>
+      <rect x="196" y="186" width="68" height="24" rx="12" fill="#0d0d10" opacity="0.85"/>
+      <text x="230" y="202" text-anchor="middle" fill="#9a9aa3">HEATMAP</text>
+      <rect x="270" y="186" width="60" height="24" rx="12" fill="#0d0d10" opacity="0.85"/>
+      <text x="300" y="202" text-anchor="middle" fill="#9a9aa3">UNITS</text>
+    </g>
+    <rect x="580" y="480" width="62" height="22" rx="6" fill="#0a0a0d" opacity="0.7"/>
+    <text x="611" y="495" text-anchor="middle" fill="#9a9aa3" font-size="10" font-weight="700">DARK</text>
+
+    <!-- simulation control bar -->
+    <rect x="102" y="522" width="556" height="52" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.08"/>
+    <circle cx="130" cy="548" r="14" fill="#7c8cff"/>
+    <path d="M126 542 l0 12 10-6 z" fill="#0a0a0d"/>
+    <text x="156" y="544" fill="#e6e6ea" font-size="12.5" font-weight="600">Cyclone Meridian — active</text>
+    <text x="156" y="560" fill="#67676f" font-size="11">speed ×2 · tick every 3s</text>
+    <rect x="560" y="536" width="78" height="24" rx="12" fill="#ff5c5c" opacity="0.16"/>
+    <text x="599" y="552" text-anchor="middle" fill="#ff8b8b" font-size="10.5" font-weight="700">LIVE</text>
+
+    <line x1="102" y1="598" x2="658" y2="598" stroke="#1c1c22" stroke-width="1.5"/>
+    <text x="102" y="628" fill="#67676f" font-size="11.5" font-family="monospace">⌘K command palette · 22 incidents · 32 resources tracked</text>
+  </g>
+
+  <!-- ============ RIGHT: OPS SUMMARY CARD ============ -->
+  <g filter="url(#soft7)">
+    <rect x="740" y="170" width="392" height="440" rx="20" fill="#131319" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="772" y="222" fill="#f3f3f6" font-size="20" font-weight="700">Ops summary</text>
+    <text x="772" y="248" fill="#67676f" font-size="13">Real-time · updates every tick</text>
+
+    <g>
+      <rect x="772" y="266" width="155" height="78" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="790" y="292" fill="#67676f" font-size="10.5" letter-spacing="0.06em">ACTIVE</text>
+      <text x="790" y="322" fill="#ff8b8b" font-size="24" font-weight="700">7</text>
+
+      <rect x="945" y="266" width="155" height="78" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="963" y="292" fill="#67676f" font-size="10.5" letter-spacing="0.06em">DEPLOYED</text>
+      <text x="963" y="322" fill="#f3f3f6" font-size="24" font-weight="700">18</text>
+    </g>
+
+    <text x="772" y="378" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">INFRASTRUCTURE HEALTH</text>
+    <rect x="772" y="390" width="328" height="10" rx="5" fill="#1c1c22"/>
+    <rect x="772" y="390" width="252" height="10" rx="5" fill="#ffbd2e"/>
+    <text x="772" y="416" fill="#67676f" font-size="11.5">76% healthy · 3 degraded</text>
+
+    <line x1="772" y1="436" x2="1100" y2="436" stroke="#1c1c22" stroke-width="1.5"/>
+
+    <text x="772" y="466" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">LIVE ALERTS</text>
+    <g font-size="12">
+      <circle cx="780" cy="486" r="4" fill="#ff5c5c"/>
+      <text x="794" y="490" fill="#e6e6ea">Flooding reported — Sector 4</text>
+      <circle cx="780" cy="512" r="4" fill="#ffbd2e"/>
+      <text x="794" y="516" fill="#e6e6ea">Unit E-12 en route, ETA 4m</text>
+      <circle cx="780" cy="538" r="4" fill="#5fd97a"/>
+      <text x="794" y="542" fill="#e6e6ea">Incident #204 contained</text>
+    </g>
+
+    <rect x="772" y="566" width="328" height="50" rx="12" fill="url(#btn7)"/>
+    <text x="936" y="596" text-anchor="middle" fill="#0a0a0d" font-size="15" font-weight="700">Open command center</text>
+  </g>
+
+  <path d="M700 380 C 715 380, 720 380, 738 380" stroke="#7c8cff" stroke-width="2" stroke-dasharray="3 6" opacity="0.5" fill="none"/>
+
+  <rect width="1200" height="780" fill="url(#dotgrid7)" opacity="0.03" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="780" fill="url(#vignette7)"/>
+</svg>

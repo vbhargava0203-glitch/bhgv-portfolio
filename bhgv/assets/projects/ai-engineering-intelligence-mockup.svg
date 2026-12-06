@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" font-family="'Space Grotesk','Inter',sans-serif">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#15151b"/>
+      <stop offset="100%" stop-color="#0a0a0d"/>
+    </linearGradient>
+    <linearGradient id="glow2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#7c8cff" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#7c8cff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="btn2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7c8cff"/>
+      <stop offset="100%" stop-color="#a7b0ff"/>
+    </linearGradient>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
+      <feDropShadow dx="0" dy="18" stdDeviation="22" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <pattern id="dotgrid2" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#ffffff"/>
+    </pattern>
+    <radialGradient id="vignette2" cx="50%" cy="42%" r="75%">
+      <stop offset="55%" stop-color="#000000" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="780" fill="url(#bg2)"/>
+  <circle cx="980" cy="120" r="360" fill="url(#glow2)"/>
+  <circle cx="120" cy="700" r="260" fill="url(#glow2)"/>
+
+  <!-- ============ LEFT: REPO ANALYZER WINDOW ============ -->
+  <g filter="url(#soft2)">
+    <rect x="70" y="90" width="620" height="600" rx="20" fill="#101014" stroke="#ffffff" stroke-opacity="0.08"/>
+    <rect x="70" y="90" width="620" height="56" rx="20" fill="#16161c"/>
+    <rect x="70" y="122" width="620" height="24" fill="#16161c"/>
+    <circle cx="102" cy="118" r="6" fill="#ff6159" opacity="0.7"/>
+    <circle cx="124" cy="118" r="6" fill="#ffbd2e" opacity="0.7"/>
+    <circle cx="146" cy="118" r="6" fill="#28c93f" opacity="0.7"/>
+    <text x="380" y="123" text-anchor="middle" fill="#9a9aa3" font-size="14" letter-spacing="0.5">Engineering Dashboard</text>
+
+    <!-- repo url bar -->
+    <rect x="102" y="172" width="556" height="42" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="122" y="198" fill="#67676f" font-size="13">github.com/vbhargava0203-glitch/CartShare</text>
+    <rect x="560" y="180" width="82" height="26" rx="13" fill="#7c8cff" opacity="0.16"/>
+    <text x="601" y="197" text-anchor="middle" fill="#a7b0ff" font-size="12" font-weight="600">Analyze</text>
+
+    <!-- stat tiles -->
+    <g>
+      <rect x="102" y="234" width="130" height="86" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="122" y="266" fill="#67676f" font-size="11" letter-spacing="0.06em">STARS</text>
+      <text x="122" y="298" fill="#f3f3f6" font-size="26" font-weight="700">128</text>
+
+      <rect x="244" y="234" width="130" height="86" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="264" y="266" fill="#67676f" font-size="11" letter-spacing="0.06em">FORKS</text>
+      <text x="264" y="298" fill="#f3f3f6" font-size="26" font-weight="700">34</text>
+
+      <rect x="386" y="234" width="130" height="86" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="406" y="266" fill="#67676f" font-size="11" letter-spacing="0.06em">CONTRIBUTORS</text>
+      <text x="406" y="298" fill="#f3f3f6" font-size="26" font-weight="700">7</text>
+
+      <rect x="528" y="234" width="130" height="86" rx="12" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+      <text x="548" y="266" fill="#67676f" font-size="11" letter-spacing="0.06em">OPEN ISSUES</text>
+      <text x="548" y="298" fill="#f3f3f6" font-size="26" font-weight="700">12</text>
+    </g>
+
+    <!-- commit activity chart -->
+    <rect x="102" y="342" width="556" height="180" rx="14" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.07"/>
+    <text x="122" y="370" fill="#9a9aa3" font-size="13" font-weight="600">Commit activity</text>
+    <g stroke="#7c8cff" stroke-width="3" fill="none" opacity="0.9">
+      <polyline points="130,480 190,460 250,470 310,420 370,440 430,400 490,410 550,380 610,395"/>
+    </g>
+    <g fill="#7c8cff">
+      <circle cx="130" cy="480" r="4"/><circle cx="190" cy="460" r="4"/><circle cx="250" cy="470" r="4"/>
+      <circle cx="310" cy="420" r="4"/><circle cx="370" cy="440" r="4"/><circle cx="430" cy="400" r="4"/>
+      <circle cx="490" cy="410" r="4"/><circle cx="550" cy="380" r="4"/><circle cx="610" cy="395" r="4"/>
+    </g>
+    <line x1="122" y1="500" x2="642" y2="500" stroke="#1c1c22" stroke-width="1.5"/>
+
+    <!-- repo table rows -->
+    <rect x="102" y="538" width="556" height="42" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="122" y="564" fill="#e6e6ea" font-size="13">CartShare</text>
+    <rect x="560" y="548" width="58" height="22" rx="11" fill="#28c93f" opacity="0.15"/>
+    <text x="589" y="563" text-anchor="middle" fill="#5fd97a" font-size="10.5" font-weight="700">LOW</text>
+
+    <rect x="102" y="588" width="556" height="42" rx="10" fill="#0d0d10" stroke="#ffffff" stroke-opacity="0.06"/>
+    <text x="122" y="614" fill="#e6e6ea" font-size="13">video-streaming-platform</text>
+    <rect x="546" y="598" width="72" height="22" rx="11" fill="#ffbd2e" opacity="0.16"/>
+    <text x="582" y="613" text-anchor="middle" fill="#ffce5c" font-size="10.5" font-weight="700">MEDIUM</text>
+  </g>
+
+  <!-- ============ RIGHT: RISK PREDICTION CARD ============ -->
+  <g filter="url(#soft2)">
+    <rect x="740" y="170" width="392" height="440" rx="20" fill="#131319" stroke="#ffffff" stroke-opacity="0.09"/>
+    <text x="772" y="222" fill="#f3f3f6" font-size="20" font-weight="700">Risk prediction</text>
+    <text x="772" y="248" fill="#67676f" font-size="13">ML model · engineering signals</text>
+
+    <!-- gauge -->
+    <circle cx="936" cy="358" r="88" fill="none" stroke="#1c1c22" stroke-width="16"/>
+    <circle cx="936" cy="358" r="88" fill="none" stroke="url(#btn2)" stroke-width="16" stroke-linecap="round"
+      stroke-dasharray="360 553" transform="rotate(-90 936 358)"/>
+    <text x="936" y="350" text-anchor="middle" fill="#f3f3f6" font-size="34" font-weight="700">LOW</text>
+    <text x="936" y="376" text-anchor="middle" fill="#67676f" font-size="12">risk score · 0.24</text>
+
+    <text x="772" y="474" fill="#9a9aa3" font-size="12" letter-spacing="0.08em">TOP SIGNALS</text>
+    <rect x="772" y="486" width="328" height="8" rx="4" fill="#1c1c22"/>
+    <rect x="772" y="486" width="238" height="8" rx="4" fill="#7c8cff"/>
+    <text x="772" y="510" fill="#67676f" font-size="11.5">Commit consistency</text>
+
+    <rect x="772" y="528" width="328" height="8" rx="4" fill="#1c1c22"/>
+    <rect x="772" y="528" width="150" height="8" rx="4" fill="#7c8cff" opacity="0.7"/>
+    <text x="772" y="552" fill="#67676f" font-size="11.5">Open issue backlog</text>
+
+    <rect x="772" y="570" width="328" height="46" rx="10" fill="#28c93f" opacity="0.1"/>
+    <circle cx="794" cy="593" r="9" fill="none" stroke="#5fd97a" stroke-width="2"/>
+    <path d="M789 593 l4 4 8-8" stroke="#5fd97a" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="812" y="598" fill="#5fd97a" font-size="12.5" font-weight="600">Stored to PostgreSQL</text>
+  </g>
+
+  <path d="M700 380 C 715 380, 720 380, 738 380" stroke="#7c8cff" stroke-width="2" stroke-dasharray="3 6" opacity="0.5" fill="none"/>
+
+  <rect width="1200" height="780" fill="url(#dotgrid2)" opacity="0.03" style="mix-blend-mode:overlay"/>
+  <rect width="1200" height="780" fill="url(#vignette2)"/>
+</svg>
